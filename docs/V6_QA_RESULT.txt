@@ -1,0 +1,4 @@
+V6 additional static checks: 1369; errors: 0
+
+Browser tests: unavailable (blocked by environment).
+Netlify form delivery: not tested, forms disabled.
