@@ -1,0 +1,11 @@
+ID,Purpose,Desktop,Mobile,Desktop filename,Mobile filename
+H01,Home hero,1600 × 1200,960 × 1200,tiap-h01-hero-desktop.png,tiap-h01-hero-mobile.png
+H02,Home study,1800 × 1200,960 × 1200,tiap-h02-study-desktop.png,tiap-h02-study-mobile.png
+H03,Sales card,1200 × 900,Same,tiap-h03-sales-card.png,
+H04,Administration card,1200 × 900,Same,tiap-h04-administration-card.png,
+H05,Operations card,1200 × 900,Same,tiap-h05-operations-card.png,
+T01,What Is TIAP hero,1600 × 1200,960 × 1200,tiap-t01-intro-desktop.png,tiap-t01-intro-mobile.png
+T02,Customer work,1800 × 1200,960 × 1200,tiap-t02-customer-work-desktop.png,tiap-t02-customer-work-mobile.png
+W01,How It Works orders,1800 × 1200,960 × 1200,tiap-w01-orders-desktop.png,tiap-w01-orders-mobile.png
+A01,Applications hero,1600 × 1200,960 × 1200,tiap-a01-applications-desktop.png,tiap-a01-applications-mobile.png
+B01,Benefits hero,1600 × 1200,960 × 1200,tiap-b01-benefits-desktop.png,tiap-b01-benefits-mobile.png

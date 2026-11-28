@@ -1,0 +1,24 @@
+TIAP.es — 28 November 2026 | GitHub/Netlify final asset handoff
+
+CONFIRMED
+- Official user-supplied logo integrated without redrawing, original source retained.
+- Favicon cropped from the existing infinity artwork (no new design).
+- 17/17 original approved photographs verified against specified pixel dimensions; originals archived.
+- 17/17 photos converted to optimized WebP; all site references resolve and decode.
+- 4 languages ES, CA, EN, HY with 6 localized pages per language; header selector on all pages.
+- 237 unique numbered catalogue items per language, 24 categories and 12 real-work stories.
+- Two distinct application/contact forms per locale; disabled pending privacy/legal completion.
+- Main document headings now have exactly one H1 per page.
+- Internal links and image paths validated; JavaScript syntax validated with Node 22.
+- Original 180-check structural verifier passes with zero failures.
+
+NOT VERIFIED / NOT CLAIMED
+- Browser visual rendering: blocked by local administrator restrictions.
+- End-to-end Netlify form delivery and spam protection: requires hosted preview and approved privacy notices.
+- Native-speaker review of all translated content.
+- Legally reviewed contact/privacy/cookie/terms details: awaiting client information.
+
+NOT PRODUCTION RELEASE
+- Forms deliberately disabled.
+- Search engine indexing deliberately blocked (noindex + robots disallow).
+- Do not change these restrictions until real contact and legal data are provided and final tests pass.
