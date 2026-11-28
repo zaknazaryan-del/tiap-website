@@ -73,7 +73,7 @@ const FORMS_ENABLED = false;
     clear.addEventListener('click',()=>{search.value='';familySel.value='all';apply();search.focus()});
     apply();
     const anchor=new URL(location.href).hash;
-    if(anchor==='\#sales'||anchor==='\#administration'||anchor==='\#operations'){
+    if(anchor==='#sales'||anchor==='#administration'||anchor==='#operations'){
       // Hero job section anchors, if present, take precedence.
       const node=document.querySelector(anchor);
       if(node)requestAnimationFrame(()=>node.scrollIntoView({block:'start'}));
@@ -95,7 +95,10 @@ const FORMS_ENABLED = false;
     toggle();
     window.addEventListener('hashchange',toggle);
     const sent=query.get('sent');
-    if(sent==='study'||sent==='general'){
+    const pendingKey='tiap_form_post_pending';
+    const pendingForm = sessionStorage.getItem(pendingKey);
+    if((sent==='study' && pendingForm==='study')||(sent==='general' && pendingForm==='general')){
+      sessionStorage.removeItem(pendingKey);
       const msgs={
         en:{general:'Thank you. Your message has been received.',study:'Thank you. Your study application has been received. We will contact you to arrange a short conversation.'},
         es:{general:'Gracias. Hemos recibido tu mensaje.',study:'Gracias. Hemos recibido tu solicitud de estudio. Contactaremos contigo para acordar una breve conversación.'},
@@ -129,6 +132,10 @@ const FORMS_ENABLED = false;
       document.querySelectorAll('.netlify-form').forEach(form=>form.addEventListener('submit',event=>event.preventDefault()));
     }
     if(FORMS_ENABLED){
+      document.querySelectorAll('.netlify-form').forEach(form=>form.addEventListener('submit',()=>{
+        // Marks a genuine, same-session POST attempt; no personal form data is stored.
+        if(form.checkValidity()) sessionStorage.setItem(pendingKey,form.name.includes('study')?'study':'general');
+      }));
       document.querySelectorAll('.netlify-form .form-submit').forEach(b=>{b.disabled=false;b.removeAttribute('aria-disabled')});
     }
   }

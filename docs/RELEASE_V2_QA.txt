@@ -1,0 +1,15 @@
+TIAP.es — V2 CORRECTION AUDIT (28 NOV 2026)
+
+Files tested: 36 localized HTML pages
+Internal links checked: 1104
+Catalogue entries rendered: 948 (237 × 4)
+Catalogue JSON IDs: [('en', 237), ('es', 237), ('ca', 237), ('hy', 237)]
+Approved image files: 17 webp photographs
+JS syntax: PASS
+Remote Google Fonts request: removed
+Contact legal and business launch dependencies: UNRESOLVED / not invented
+Netlify form sending: DISABLED, end-to-end live test pending
+Actual-browser responsive test: NOT VERIFIED
+Translation fidelity: 6 main pages have consistent section and heading organization; catalogue ES/CA/HY descriptions are CONDENSED, not verbatim translations of complete EN texts. These require full translation and native editorial review.
+
+Errors: 0

@@ -58,3 +58,9 @@ No public pricing, no robot mascot imagery, no claims of guaranteed business out
 - Keep the 237 catalogue IDs stable and preserve feasibility, permission, and quality claims in all translations.
 - Do not invent phone numbers, addresses, social profiles, legal details, prices, outcomes, or form submission confirmations.
 - Complete and test all launch blockers before removing the search-engine restrictions.
+
+
+## V2 corrections (28 November 2026)
+
+See `docs/RELEASE_CORRECTIONS_V2.md` and `docs/RELEASE_V2_QA.txt`.
+The full approved original TIAP logo is retained, and header uses a crop without its lower descriptor. Home and What Is TIAP begin with `TIAP — Trabajador IA Personalizado`. Contact/Study copy, legal language routing and confirmation-flow issues corrected. Forms and indexing stay disabled before approved legal/contact setup. Catalogue localized descriptions still need a full non-condensed translation review.
