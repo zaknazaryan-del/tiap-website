@@ -1,0 +1,3 @@
+User-agent: *
+Disallow: /
+# Remove this launch safeguard after legal, contact and image review.

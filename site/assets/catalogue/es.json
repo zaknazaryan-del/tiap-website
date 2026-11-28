@@ -1,0 +1,1926 @@
+{
+  "title": "TIAP — Catálogo completo de aplicaciones",
+  "status": "Localized editorial translation — website copy to proofread before publication",
+  "language": "es",
+  "description": "Ejemplos de posibles tareas para trabajadores digitales TIAP personalizados. Cada TIAP propuesto debe superar el estudio y la evaluación de viabilidad. Un trabajador tiene una función coherente que puede incluir muchas tareas relacionadas. Los permisos, los datos y las aprobaciones se definen para cada cliente.",
+  "brand": "TIAP",
+  "descriptor": "Trabajador IA Personalizado",
+  "application_count": 237,
+  "category_count": 24,
+  "family_count": 5,
+  "families": [
+    {
+      "id": "communications-growth",
+      "name": "Clientes, ventas y marketing",
+      "area_ids": [
+        "01",
+        "02",
+        "03",
+        "04"
+      ],
+      "application_count": 45
+    },
+    {
+      "id": "office-commerce",
+      "name": "Oficina, finanzas y operaciones comerciales",
+      "area_ids": [
+        "05",
+        "06",
+        "07",
+        "08",
+        "09",
+        "10"
+      ],
+      "application_count": 59
+    },
+    {
+      "id": "people-operations",
+      "name": "Equipos, operaciones y dirección",
+      "area_ids": [
+        "11",
+        "12",
+        "13",
+        "14",
+        "15"
+      ],
+      "application_count": 50
+    },
+    {
+      "id": "industries",
+      "name": "Sectores y despachos especializados",
+      "area_ids": [
+        "16",
+        "17",
+        "18",
+        "19",
+        "20",
+        "21",
+        "22"
+      ],
+      "application_count": 65
+    },
+    {
+      "id": "systems-controls",
+      "name": "Tecnología, cumplimiento y control",
+      "area_ids": [
+        "23",
+        "24"
+      ],
+      "application_count": 18
+    }
+  ],
+  "areas": [
+    {
+      "id": "01",
+      "slug": "email-and-professional-communications",
+      "title": "Correo electrónico y comunicaciones profesionales",
+      "count": 11,
+      "applications": [
+        {
+          "id": "01.01",
+          "area_id": "01",
+          "title": "Clasificar los correos recibidos",
+          "detail": "Cuando llegan mensajes a un buzón autorizado, TIAP identifica al remitente y el motivo, asigna categorías (clientes, facturas, reclamaciones, citas) y deriva cada mensaje a la carpeta o persona indicada según las reglas acordadas.",
+          "area": "Correo electrónico y comunicaciones profesionales"
+        },
+        {
+          "id": "01.02",
+          "area_id": "01",
+          "title": "Preparar respuestas con datos de la empresa",
+          "detail": "Cuando un cliente pregunta por un pedido, entrega o servicio, TIAP consulta la información permitida y redacta una respuesta adecuada. La presenta para revisión o la envía si esa clase de respuesta está expresamente autorizada.",
+          "area": "Correo electrónico y comunicaciones profesionales"
+        },
+        {
+          "id": "01.03",
+          "area_id": "01",
+          "title": "Responder preguntas frecuentes sobre productos y servicios",
+          "detail": "TIAP consulta los materiales aprobados de la empresa para responder sobre productos, horarios y procedimientos. Las preguntas ambiguas o no documentadas pasan a un empleado en lugar de recibir una respuesta inventada.",
+          "area": "Correo electrónico y comunicaciones profesionales"
+        },
+        {
+          "id": "01.04",
+          "area_id": "01",
+          "title": "Personalizar comunicaciones comerciales salientes",
+          "detail": "Con una empresa destinataria y datos de contacto autorizados, TIAP investiga información relevante, identifica necesidades posibles y prepara un mensaje adaptado al destinatario, respetando las reglas de contacto y marketing acordadas.",
+          "area": "Correo electrónico y comunicaciones profesionales"
+        },
+        {
+          "id": "01.05",
+          "area_id": "01",
+          "title": "Hacer seguimiento de correos sin respuesta",
+          "detail": "TIAP registra qué mensajes se enviaron y sus plazos. Si no llega respuesta en la conversación correspondiente, prepara o envía un seguimiento permitido, respetando la frecuencia y deteniéndose si hay respuesta u oposición.",
+          "area": "Correo electrónico y comunicaciones profesionales"
+        },
+        {
+          "id": "01.06",
+          "area_id": "01",
+          "title": "Avisar sobre mensajes urgentes",
+          "detail": "Si un correo indica una entrega fallida, un problema urgente o un plazo próximo, TIAP informa al responsable, muestra el mensaje original y sugiere el siguiente paso. Los casos dudosos se derivan a una persona.",
+          "area": "Correo electrónico y comunicaciones profesionales"
+        },
+        {
+          "id": "01.07",
+          "area_id": "01",
+          "title": "Procesar archivos adjuntos al correo",
+          "detail": "TIAP reconoce pedidos, formularios, facturas o documentos firmados adjuntos, extrae los datos autorizados y los guarda en ubicaciones aprobadas, vinculándolos al cliente o expediente correcto. Señala páginas ausentes y datos inconsistentes.",
+          "area": "Correo electrónico y comunicaciones profesionales"
+        },
+        {
+          "id": "01.08",
+          "area_id": "01",
+          "title": "Comunicarse en varios idiomas",
+          "detail": "Ante una consulta en francés, alemán u otro idioma compatible, TIAP la interpreta, comprueba los datos autorizados de la empresa y prepara una respuesta natural en ese idioma, con traducción interna para el empleado si hace falta.",
+          "area": "Correo electrónico y comunicaciones profesionales"
+        },
+        {
+          "id": "01.09",
+          "area_id": "01",
+          "title": "Coordinar una bandeja de entrada compartida",
+          "detail": "En un buzón de ventas o soporte, TIAP identifica quién lleva cada conversación, evita duplicidades cuando es posible, actualiza el estado y organiza los mensajes pendientes para el equipo.",
+          "area": "Correo electrónico y comunicaciones profesionales"
+        },
+        {
+          "id": "01.10",
+          "area_id": "01",
+          "title": "Resumir cada mañana el correo recibido",
+          "detail": "A una hora acordada, TIAP revisa los mensajes autorizados y entrega un resumen con urgencias, respuestas pendientes, documentos recibidos y decisiones necesarias, enlazando a los correos originales.",
+          "area": "Correo electrónico y comunicaciones profesionales"
+        },
+        {
+          "id": "01.11",
+          "area_id": "01",
+          "title": "Convertir correos en tareas concretas",
+          "detail": "Si un mensaje contiene varias solicitudes, TIAP las separa, crea tareas en el sistema autorizado, asigna responsables y fechas límite y conserva el vínculo con el correo de origen.",
+          "area": "Correo electrónico y comunicaciones profesionales"
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "slug": "customer-service-and-multichannel-assistance",
+      "title": "Atención al cliente y asistencia multicanal",
+      "count": 12,
+      "applications": [
+        {
+          "id": "02.01",
+          "area_id": "02",
+          "title": "Responder preguntas del chat de la web",
+          "detail": "TIAP consulta la información empresarial aprobada para responder preguntas habituales de visitantes, recoge los datos necesarios de consultas complejas y traslada a empleados los casos fuera de su alcance.",
+          "area": "Atención al cliente y asistencia multicanal"
+        },
+        {
+          "id": "02.02",
+          "area_id": "02",
+          "title": "Atender consultas por WhatsApp Business",
+          "detail": "Con una integración WhatsApp Business adecuada y autorizada, TIAP recibe preguntas habituales, facilita datos verificados, recoge solicitudes y prepara o envía respuestas permitidas. Respeta las reglas del canal y deriva los casos necesarios a una persona.",
+          "area": "Atención al cliente y asistencia multicanal"
+        },
+        {
+          "id": "02.03",
+          "area_id": "02",
+          "title": "Atender llamadas mediante un sistema de voz",
+          "detail": "Con telefonía integrada, TIAP puede contestar llamadas seleccionadas, recoger datos, informar de horarios, registrar mensajes o organizar devoluciones de llamada. El interlocutor sabe que habla con un sistema automatizado y los asuntos delicados pasan a una persona.",
+          "area": "Atención al cliente y asistencia multicanal"
+        },
+        {
+          "id": "02.04",
+          "area_id": "02",
+          "title": "Ofrecer atención fuera del horario de oficina",
+          "detail": "Por la noche o en fines de semana, TIAP puede acusar recibo, responder preguntas factuales autorizadas y registrar lo que debe resolver el equipo. Depende de los canales conectados y no garantiza resolverlo todo de inmediato.",
+          "area": "Atención al cliente y asistencia multicanal"
+        },
+        {
+          "id": "02.05",
+          "area_id": "02",
+          "title": "Consultar el estado de pedidos o incidencias",
+          "detail": "Cuando un cliente pregunta por su pedido, TIAP localiza el registro autorizado y comunica el estado real más reciente. Solo facilita fechas estimadas si el sistema conectado las proporciona.",
+          "area": "Atención al cliente y asistencia multicanal"
+        },
+        {
+          "id": "02.06",
+          "area_id": "02",
+          "title": "Registrar correctamente las reclamaciones",
+          "detail": "TIAP recoge datos del cliente, producto, factura, fechas, descripción y adjuntos; crea el expediente y lo asigna a la persona indicada. No inventa compensaciones, responsabilidades ni soluciones garantizadas.",
+          "area": "Atención al cliente y asistencia multicanal"
+        },
+        {
+          "id": "02.07",
+          "area_id": "02",
+          "title": "Clasificar incidencias de soporte",
+          "detail": "TIAP clasifica solicitudes según tipo, contrato y urgencia, prepara el historial y posibles primeros pasos, y establece la vía de escalado. Las decisiones técnicas o contractuales quedan en manos autorizadas.",
+          "area": "Atención al cliente y asistencia multicanal"
+        },
+        {
+          "id": "02.08",
+          "area_id": "02",
+          "title": "Organizar una devolución de llamada",
+          "detail": "Si un cliente necesita hablar con alguien, TIAP solicita nombre, teléfono, motivo y horario preferido, comprueba las reglas de agenda y registra la llamada pendiente. Solo confirma citas efectivamente guardadas.",
+          "area": "Atención al cliente y asistencia multicanal"
+        },
+        {
+          "id": "02.09",
+          "area_id": "02",
+          "title": "Solicitar opiniones tras completar un servicio",
+          "detail": "Al confirmarse la finalización de un pedido o servicio, TIAP envía una encuesta autorizada, registra la respuesta y crea una tarea de seguimiento si la valoración es negativa.",
+          "area": "Atención al cliente y asistencia multicanal"
+        },
+        {
+          "id": "02.10",
+          "area_id": "02",
+          "title": "Ayudar con devoluciones y garantías",
+          "detail": "TIAP comprueba la venta y las condiciones publicadas, recoge motivos y pruebas y prepara un expediente de devolución para revisión, sin conceder excepciones fuera de sus permisos.",
+          "area": "Atención al cliente y asistencia multicanal"
+        },
+        {
+          "id": "02.11",
+          "area_id": "02",
+          "title": "Recuperar conversaciones de clientes interrumpidas",
+          "detail": "Cuando una consulta queda abierta, TIAP detecta qué información falta, envía una petición de aclaración en el momento acordado y actualiza el caso al recibir respuesta. Se detiene al resolverse o derivarse.",
+          "area": "Atención al cliente y asistencia multicanal"
+        },
+        {
+          "id": "02.12",
+          "area_id": "02",
+          "title": "Convertir llamadas y chats en registros útiles",
+          "detail": "Cuando se cumplen los requisitos de grabación, transcripción y consentimiento, TIAP resume la conversación, las solicitudes, los compromisos y las tareas pendientes, vinculando el resumen al expediente correcto.",
+          "area": "Atención al cliente y asistencia multicanal"
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "slug": "prospecting-sales-and-crm",
+      "title": "Prospección, ventas y CRM",
+      "count": 12,
+      "applications": [
+        {
+          "id": "03.01",
+          "area_id": "03",
+          "title": "Identificar clientes potenciales en un mercado",
+          "detail": "El responsable define sector, zona y perfil ideal. TIAP investiga empresas mediante fuentes permitidas y prepara una lista de candidatos con razones verificables de su adecuación.",
+          "area": "Prospección, ventas y CRM"
+        },
+        {
+          "id": "03.02",
+          "area_id": "03",
+          "title": "Calificar oportunidades comerciales recibidas",
+          "detail": "Cuando llega un formulario, TIAP comprueba si el contacto cumple los criterios de zona, presupuesto o servicio, pide datos faltantes y asigna una prioridad sin inventar información.",
+          "area": "Prospección, ventas y CRM"
+        },
+        {
+          "id": "03.03",
+          "area_id": "03",
+          "title": "Investigar una empresa antes de contactar",
+          "detail": "TIAP consulta la web, información pública y registros permitidos de la empresa candidata para comprender su actividad y posibles necesidades, y prepara una ficha breve con datos y preguntas pendientes.",
+          "area": "Prospección, ventas y CRM"
+        },
+        {
+          "id": "03.04",
+          "area_id": "03",
+          "title": "Identificar contactos profesionales adecuados",
+          "detail": "TIAP busca departamentos o responsables relevantes en fuentes legales y autorizadas, diferencia los datos confirmados de las suposiciones e indica la fuente, sin inventar nombres ni información privada.",
+          "area": "Prospección, ventas y CRM"
+        },
+        {
+          "id": "03.05",
+          "area_id": "03",
+          "title": "Preparar un primer mensaje adaptado a la empresa",
+          "detail": "TIAP combina la investigación del posible cliente con los productos y ventajas reales de la empresa para redactar un mensaje comercial personalizado y verificable que un responsable puede aprobar antes del envío.",
+          "area": "Prospección, ventas y CRM"
+        },
+        {
+          "id": "03.06",
+          "area_id": "03",
+          "title": "Gestionar secuencias de seguimiento comercial",
+          "detail": "Tras una comunicación autorizada, TIAP registra a quién se contactó, cuándo y por qué, y si respondió. Sigue solo la secuencia aprobada y se detiene ante respuesta, rechazo, baja o incidencia.",
+          "area": "Prospección, ventas y CRM"
+        },
+        {
+          "id": "03.07",
+          "area_id": "03",
+          "title": "Actualizar automáticamente el CRM",
+          "detail": "Después de llamadas, correos o reuniones autorizados, TIAP registra notas, fechas, productos, siguientes pasos y responsables en el CRM conectado, detectando duplicados y solicitando confirmación cuando hay dudas de identidad.",
+          "area": "Prospección, ventas y CRM"
+        },
+        {
+          "id": "03.08",
+          "area_id": "03",
+          "title": "Preparar presupuestos para clientes",
+          "detail": "TIAP recibe la solicitud, consulta el catálogo, las reglas de precios y las condiciones comerciales autorizadas y prepara un presupuesto. Descuentos o condiciones excepcionales pasan al responsable para su aprobación.",
+          "area": "Prospección, ventas y CRM"
+        },
+        {
+          "id": "03.09",
+          "area_id": "03",
+          "title": "Hacer seguimiento de presupuestos pendientes",
+          "detail": "TIAP controla el estado y antigüedad de las ofertas, prepara recordatorios permitidos, registra objeciones y avisa al vendedor cuando el cliente pide cambios o negociaciones.",
+          "area": "Prospección, ventas y CRM"
+        },
+        {
+          "id": "03.10",
+          "area_id": "03",
+          "title": "Reactivar clientes inactivos",
+          "detail": "Respetando los permisos y las normas de contacto, TIAP detecta clientes que no compran desde hace cierto tiempo, consulta sus preferencias y prepara mensajes específicos para recuperar el contacto.",
+          "area": "Prospección, ventas y CRM"
+        },
+        {
+          "id": "03.11",
+          "area_id": "03",
+          "title": "Detectar oportunidades de venta cruzada",
+          "detail": "TIAP revisa el historial de compra permitido y el catálogo actual para sugerir productos o servicios que complementen los utilizados por el cliente, sin prometer beneficios no comprobados.",
+          "area": "Prospección, ventas y CRM"
+        },
+        {
+          "id": "03.12",
+          "area_id": "03",
+          "title": "Preparar a un vendedor antes de una reunión",
+          "detail": "TIAP reúne notas del CRM, correos recientes, pedidos y datos públicos de la empresa en un resumen con oportunidades, objeciones y decisiones pendientes, evitando la búsqueda manual de información.",
+          "area": "Prospección, ventas y CRM"
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "slug": "marketing-content-and-brand-communications",
+      "title": "Marketing, contenidos y comunicación de marca",
+      "count": 10,
+      "applications": [
+        {
+          "id": "04.01",
+          "area_id": "04",
+          "title": "Planificar un calendario de redes sociales",
+          "detail": "TIAP organiza objetivos, fechas, productos y temas aprobados en un calendario semanal o mensual. El responsable puede aprobarlo antes de elaborar las publicaciones.",
+          "area": "Marketing, contenidos y comunicación de marca"
+        },
+        {
+          "id": "04.02",
+          "area_id": "04",
+          "title": "Redactar publicaciones con el estilo de la marca",
+          "detail": "TIAP utiliza datos de productos, imágenes, temas de temporada y tono de marca para preparar publicaciones adaptadas a cada red. Las afirmaciones y los textos sensibles se revisan antes de publicarse.",
+          "area": "Marketing, contenidos y comunicación de marca"
+        },
+        {
+          "id": "04.03",
+          "area_id": "04",
+          "title": "Programar publicaciones aprobadas",
+          "detail": "Mediante una integración compatible, TIAP programa o publica contenidos ya aprobados, registra los resultados y avisa de posibles fallos, dentro de los límites de acceso de cada plataforma.",
+          "area": "Marketing, contenidos y comunicación de marca"
+        },
+        {
+          "id": "04.04",
+          "area_id": "04",
+          "title": "Preparar un boletín para clientes",
+          "detail": "TIAP segmenta una lista autorizada, redacta asuntos y contenidos, comprueba enlaces y presenta el boletín para su aprobación. El envío respeta los consentimientos y las opciones de baja.",
+          "area": "Marketing, contenidos y comunicación de marca"
+        },
+        {
+          "id": "04.05",
+          "area_id": "04",
+          "title": "Crear borradores para web y blog",
+          "detail": "A partir de un tema aprobado y datos reales de la empresa, TIAP prepara páginas, artículos y preguntas frecuentes para revisión de precisión, aspectos legales y tono antes de publicarlos.",
+          "area": "Marketing, contenidos y comunicación de marca"
+        },
+        {
+          "id": "04.06",
+          "area_id": "04",
+          "title": "Supervisar opiniones publicadas de clientes",
+          "detail": "TIAP revisa comentarios y reseñas en fuentes permitidas, identifica temas repetidos y prepara respuestas. Las reclamaciones delicadas o que afecten a la reputación pasan a una persona.",
+          "area": "Marketing, contenidos y comunicación de marca"
+        },
+        {
+          "id": "04.07",
+          "area_id": "04",
+          "title": "Comparar la comunicación de la competencia",
+          "detail": "Periódicamente, TIAP examina webs y anuncios públicos de competidores, detecta cambios y prepara comparaciones con fuentes, distinguiendo hechos de suposiciones.",
+          "area": "Marketing, contenidos y comunicación de marca"
+        },
+        {
+          "id": "04.08",
+          "area_id": "04",
+          "title": "Analizar resultados de campañas",
+          "detail": "TIAP consulta herramientas compatibles de publicidad, correo o analítica y compara visitas, consultas y contactos con los objetivos. No atribuye ventas sin datos que lo demuestren.",
+          "area": "Marketing, contenidos y comunicación de marca"
+        },
+        {
+          "id": "04.09",
+          "area_id": "04",
+          "title": "Preparar una lista de materiales para campañas",
+          "detail": "Para un lanzamiento o evento, TIAP enumera páginas, gráficos, autorizaciones, mensajes y fechas necesarias, y controla qué está terminado y qué falta.",
+          "area": "Marketing, contenidos y comunicación de marca"
+        },
+        {
+          "id": "04.10",
+          "area_id": "04",
+          "title": "Adaptar campañas a otros mercados",
+          "detail": "TIAP adapta materiales aprobados a idiomas, públicos o regiones diferentes, conservando los hechos clave y señalando aspectos legales o culturales que deben revisarse.",
+          "area": "Marketing, contenidos y comunicación de marca"
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "slug": "general-administration-and-document-handling",
+      "title": "Administración general y gestión documental",
+      "count": 10,
+      "applications": [
+        {
+          "id": "05.01",
+          "area_id": "05",
+          "title": "Transferir información entre programas",
+          "detail": "TIAP lee datos de una aplicación autorizada, comprueba los campos necesarios y posibles duplicados y los introduce en otro sistema, registrando errores o entradas rechazadas.",
+          "area": "Administración general y gestión documental"
+        },
+        {
+          "id": "05.02",
+          "area_id": "05",
+          "title": "Organizar archivos recibidos de la empresa",
+          "detail": "TIAP reconoce los tipos de documentos, extrae datos permitidos, asigna nombres coherentes y los guarda en las carpetas aprobadas. Los archivos desconocidos pasan a revisión.",
+          "area": "Administración general y gestión documental"
+        },
+        {
+          "id": "05.03",
+          "area_id": "05",
+          "title": "Extraer datos de documentos escaneados",
+          "detail": "TIAP lee facturas, formularios o cartas escaneadas, identifica los campos necesarios y verifica su legibilidad. Los datos dudosos se envían a corrección manual.",
+          "area": "Administración general y gestión documental"
+        },
+        {
+          "id": "05.04",
+          "area_id": "05",
+          "title": "Rellenar formularios repetitivos",
+          "detail": "TIAP toma información de bases de datos autorizadas, completa borradores de formularios y señala lo que falta. La presentación definitiva sigue las autorizaciones establecidas.",
+          "area": "Administración general y gestión documental"
+        },
+        {
+          "id": "05.05",
+          "area_id": "05",
+          "title": "Controlar vencimientos de documentos",
+          "detail": "TIAP registra fechas de renovación de seguros, permisos, certificados y documentos de clientes, y avisa con antelación a los responsables.",
+          "area": "Administración general y gestión documental"
+        },
+        {
+          "id": "05.06",
+          "area_id": "05",
+          "title": "Comparar datos entre documentos",
+          "detail": "TIAP verifica nombres, NIF, referencias de pedido, importes y direcciones entre documentos y señala las diferencias con sus fuentes, sin realizar cambios no autorizados.",
+          "area": "Administración general y gestión documental"
+        },
+        {
+          "id": "05.07",
+          "area_id": "05",
+          "title": "Preparar cartas y certificados habituales",
+          "detail": "Con plantillas aprobadas, TIAP redacta acuses de recibo, avisos y confirmaciones con datos correctos. Los documentos que requieren firma formal pasan al empleado responsable.",
+          "area": "Administración general y gestión documental"
+        },
+        {
+          "id": "05.08",
+          "area_id": "05",
+          "title": "Enviar documentos a revisión y firma",
+          "detail": "TIAP identifica el circuito de aprobación de un documento, lo envía a cada participante autorizado y registra las aprobaciones o rechazos.",
+          "area": "Administración general y gestión documental"
+        },
+        {
+          "id": "05.09",
+          "area_id": "05",
+          "title": "Encontrar documentos de la empresa",
+          "detail": "Ante una petición de contrato, factura o informe, TIAP busca en los archivos conectados con los permisos del solicitante y devuelve el documento correcto o indica las dudas.",
+          "area": "Administración general y gestión documental"
+        },
+        {
+          "id": "05.10",
+          "area_id": "05",
+          "title": "Mantener un registro de expedientes administrativos",
+          "detail": "TIAP abre un expediente para cada solicitud, adjunta documentos, actualiza estados, controla responsables y plazos y lo cierra solo cuando se cumplen las condiciones acordadas.",
+          "area": "Administración general y gestión documental"
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "slug": "invoicing-expenses-cash-flow-and-accounting-support",
+      "title": "Facturación, gastos, tesorería y apoyo contable",
+      "count": 11,
+      "applications": [
+        {
+          "id": "06.01",
+          "area_id": "06",
+          "title": "Preparar facturas de trabajos terminados",
+          "detail": "Cuando se completa un servicio o pedido, TIAP comprueba cliente, precios, impuestos y documentación y prepara el borrador de factura en el programa compatible. La emisión exige los controles correspondientes.",
+          "area": "Facturación, gastos, tesorería y apoyo contable"
+        },
+        {
+          "id": "06.02",
+          "area_id": "06",
+          "title": "Procesar facturas recibidas de proveedores",
+          "detail": "TIAP extrae proveedor, número, fecha, base, impuestos e importe total, guarda el original y señala documentos ilegibles, duplicados o discrepancias antes de contabilizar o pagar.",
+          "area": "Facturación, gastos, tesorería y apoyo contable"
+        },
+        {
+          "id": "06.03",
+          "area_id": "06",
+          "title": "Preparar asientos contables para revisión",
+          "detail": "TIAP sugiere cuentas o categorías conforme a las reglas de la empresa, acompañadas de justificantes. Un contable autorizado valida los asientos que requieren criterio profesional.",
+          "area": "Facturación, gastos, tesorería y apoyo contable"
+        },
+        {
+          "id": "06.04",
+          "area_id": "06",
+          "title": "Controlar facturas pendientes de cobro",
+          "detail": "TIAP consulta la contabilidad autorizada, distingue deudas realmente vencidas de importes discutidos o ya pagados y prepara una lista priorizada de cobros pendientes.",
+          "area": "Facturación, gastos, tesorería y apoyo contable"
+        },
+        {
+          "id": "06.05",
+          "area_id": "06",
+          "title": "Enviar recordatorios de pago autorizados",
+          "detail": "Para facturas realmente pendientes, TIAP prepara mensajes educados según condiciones e historial, los envía cuando está autorizado y deriva las disputas a una persona.",
+          "area": "Facturación, gastos, tesorería y apoyo contable"
+        },
+        {
+          "id": "06.06",
+          "area_id": "06",
+          "title": "Ayudar en la conciliación bancaria",
+          "detail": "TIAP compara movimientos bancarios con apuntes contables, propone coincidencias y señala importes parciales, duplicados o sin explicación. La conciliación final requiere los controles asignados.",
+          "area": "Facturación, gastos, tesorería y apoyo contable"
+        },
+        {
+          "id": "06.07",
+          "area_id": "06",
+          "title": "Revisar gastos de empleados",
+          "detail": "TIAP comprueba tickets, informes de gastos, campos obligatorios, cálculos y límites, y prepara una lista de excepciones. El reembolso lo aprueba una persona autorizada.",
+          "area": "Facturación, gastos, tesorería y apoyo contable"
+        },
+        {
+          "id": "06.08",
+          "area_id": "06",
+          "title": "Preparar informes de tesorería",
+          "detail": "TIAP reúne saldos autorizados, cobros previstos y pagos programados, y presenta una visión fechada de la liquidez, diferenciando datos reales de previsiones.",
+          "area": "Facturación, gastos, tesorería y apoyo contable"
+        },
+        {
+          "id": "06.09",
+          "area_id": "06",
+          "title": "Seguir presupuestos y gastos por departamento",
+          "detail": "TIAP compara los gastos realizados con el presupuesto aprobado, destaca partidas anómalas y muestra las operaciones justificativas para facilitar la revisión.",
+          "area": "Facturación, gastos, tesorería y apoyo contable"
+        },
+        {
+          "id": "06.10",
+          "area_id": "06",
+          "title": "Detectar posibles facturas o pagos duplicados",
+          "detail": "TIAP compara proveedores, números, importes, fechas y documentos para señalar duplicidades. No elimina asientos ni revierte transferencias por su cuenta.",
+          "area": "Facturación, gastos, tesorería y apoyo contable"
+        },
+        {
+          "id": "06.11",
+          "area_id": "06",
+          "title": "Preparar expedientes para periodos fiscales",
+          "detail": "TIAP ordena facturas y justificantes por periodo, identifica documentos faltantes y prepara la carpeta para el contable o gestoría. No presta asesoramiento fiscal ni presenta declaraciones autónomamente.",
+          "area": "Facturación, gastos, tesorería y apoyo contable"
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "slug": "purchasing-and-supplier-management",
+      "title": "Compras y gestión de proveedores",
+      "count": 9,
+      "applications": [
+        {
+          "id": "07.01",
+          "area_id": "07",
+          "title": "Investigar proveedores alternativos",
+          "detail": "TIAP busca proveedores en fuentes aprobadas o públicas, compara opciones y recopila especificaciones, contactos y limitaciones para que el comprador elija.",
+          "area": "Compras y gestión de proveedores"
+        },
+        {
+          "id": "07.02",
+          "area_id": "07",
+          "title": "Solicitar presupuestos a proveedores",
+          "detail": "TIAP prepara solicitudes homogéneas con cantidades, calidad, lugar y fecha de entrega, las envía a proveedores autorizados y organiza las respuestas en el expediente correspondiente.",
+          "area": "Compras y gestión de proveedores"
+        },
+        {
+          "id": "07.03",
+          "area_id": "07",
+          "title": "Comparar ofertas de forma objetiva",
+          "detail": "TIAP prepara una tabla de precios, transporte, pedidos mínimos, plazos, pagos y exclusiones, señalando datos poco claros y diferencias relevantes.",
+          "area": "Compras y gestión de proveedores"
+        },
+        {
+          "id": "07.04",
+          "area_id": "07",
+          "title": "Preparar órdenes de compra",
+          "detail": "Tras la selección aprobada del proveedor, TIAP redacta la orden con códigos, cantidades, condiciones y referencias, solicitando aprobación cuando se superan los límites establecidos.",
+          "area": "Compras y gestión de proveedores"
+        },
+        {
+          "id": "07.05",
+          "area_id": "07",
+          "title": "Controlar las confirmaciones de los proveedores",
+          "detail": "TIAP comprueba las cantidades, fechas y condiciones confirmadas después del pedido; si falta confirmación o cambia algo, genera una tarea para compras.",
+          "area": "Compras y gestión de proveedores"
+        },
+        {
+          "id": "07.06",
+          "area_id": "07",
+          "title": "Seguir entregas y retrasos",
+          "detail": "TIAP recibe avisos de envío compatibles, los compara con las fechas previstas y alerta al equipo cuando un retraso puede afectar al trabajo.",
+          "area": "Compras y gestión de proveedores"
+        },
+        {
+          "id": "07.07",
+          "area_id": "07",
+          "title": "Evaluar el rendimiento de proveedores",
+          "detail": "A partir de entregas e incidencias registradas, TIAP prepara informes de puntualidad, cambios de precio y problemas repetidos, útiles para compras y negociaciones.",
+          "area": "Compras y gestión de proveedores"
+        },
+        {
+          "id": "07.08",
+          "area_id": "07",
+          "title": "Vigilar renovaciones de contratos y tarifas",
+          "detail": "TIAP controla los vencimientos y revisiones de acuerdos con proveedores, avisa a los responsables y puede comparar las condiciones nuevas con las anteriores.",
+          "area": "Compras y gestión de proveedores"
+        },
+        {
+          "id": "07.09",
+          "area_id": "07",
+          "title": "Coordinar discrepancias y devoluciones a proveedores",
+          "detail": "Cuando la mercancía no coincide con lo pedido, TIAP reúne pedido, albarán, fotos y diferencias, prepara la reclamación y sigue su resolución.",
+          "area": "Compras y gestión de proveedores"
+        }
+      ]
+    },
+    {
+      "id": "08",
+      "slug": "orders-customer-fulfilment-and-commercial-operations",
+      "title": "Pedidos, entregas a clientes y operaciones comerciales",
+      "count": 10,
+      "applications": [
+        {
+          "id": "08.01",
+          "area_id": "08",
+          "title": "Convertir pedidos por correo en registros estructurados",
+          "detail": "TIAP extrae de un email libre los productos, cantidades, instrucciones y referencias, los comprueba con el catálogo aprobado y prepara el pedido, señalando datos incompletos.",
+          "area": "Pedidos, entregas a clientes y operaciones comerciales"
+        },
+        {
+          "id": "08.02",
+          "area_id": "08",
+          "title": "Comprobar precios y condiciones de cada cliente",
+          "detail": "Antes de aceptar un pedido, TIAP revisa tarifas acordadas, descuentos, mínimos, ofertas vigentes y reglas de crédito, derivando las excepciones a los responsables.",
+          "area": "Pedidos, entregas a clientes y operaciones comerciales"
+        },
+        {
+          "id": "08.03",
+          "area_id": "08",
+          "title": "Confirmar pedidos con precisión",
+          "detail": "Una vez validado y autorizado el pedido, TIAP envía la confirmación con productos, cantidades y condiciones conocidas, sin prometer existencias o fechas no verificadas.",
+          "area": "Pedidos, entregas a clientes y operaciones comerciales"
+        },
+        {
+          "id": "08.04",
+          "area_id": "08",
+          "title": "Gestionar cambios en pedidos de clientes",
+          "detail": "Si cambian cantidades o fechas, TIAP localiza el pedido, comprueba si aún puede modificarse, prepara el cambio y solicita las aprobaciones necesarias antes de informar al cliente.",
+          "area": "Pedidos, entregas a clientes y operaciones comerciales"
+        },
+        {
+          "id": "08.05",
+          "area_id": "08",
+          "title": "Detectar datos faltantes antes del envío",
+          "detail": "TIAP revisa direcciones, instrucciones de transporte, contactos, datos fiscales y requisitos especiales, y pide aclaraciones para evitar bloqueos en expedición.",
+          "area": "Pedidos, entregas a clientes y operaciones comerciales"
+        },
+        {
+          "id": "08.06",
+          "area_id": "08",
+          "title": "Preparar pedidos recurrentes",
+          "detail": "Según los pedidos habituales documentados y las reglas de negocio, TIAP propone un nuevo pedido para confirmación del cliente, sin realizar cargos automáticos no solicitados.",
+          "area": "Pedidos, entregas a clientes y operaciones comerciales"
+        },
+        {
+          "id": "08.07",
+          "area_id": "08",
+          "title": "Coordinar facturación y preparación de pedidos",
+          "detail": "Cuando un pedido alcanza la fase autorizada, TIAP conecta la confirmación de entrega con la facturación y verifica las referencias y cantidades correspondientes.",
+          "area": "Pedidos, entregas a clientes y operaciones comerciales"
+        },
+        {
+          "id": "08.08",
+          "area_id": "08",
+          "title": "Mantener informados a los clientes ante incidencias",
+          "detail": "Si se confirma una falta de stock o un retraso, TIAP prepara una actualización factual, la envía si está autorizado y abre seguimiento hasta resolver el problema.",
+          "area": "Pedidos, entregas a clientes y operaciones comerciales"
+        },
+        {
+          "id": "08.09",
+          "area_id": "08",
+          "title": "Seguir solicitudes de devolución o abono",
+          "detail": "TIAP relaciona la venta original, los motivos, documentos y pasos propuestos. Los abonos, reembolsos y ajustes económicos requieren aprobación humana.",
+          "area": "Pedidos, entregas a clientes y operaciones comerciales"
+        },
+        {
+          "id": "08.10",
+          "area_id": "08",
+          "title": "Mantener actualizado el catálogo comercial",
+          "detail": "Cuando cambia una tarifa, especificación o descripción aprobada, TIAP ayuda a actualizar los registros y materiales conectados, con revisión para evitar modificaciones no autorizadas.",
+          "area": "Pedidos, entregas a clientes y operaciones comerciales"
+        }
+      ]
+    },
+    {
+      "id": "09",
+      "slug": "inventory-warehouse-deliveries-and-logistics",
+      "title": "Inventario, almacén, entregas y logística",
+      "count": 10,
+      "applications": [
+        {
+          "id": "09.01",
+          "area_id": "09",
+          "title": "Avisar cuando el stock baja del mínimo",
+          "detail": "TIAP consulta inventario autorizado a los intervalos acordados, compara existencias con mínimos y prepara avisos de reposición con productos y cantidades registradas.",
+          "area": "Inventario, almacén, entregas y logística"
+        },
+        {
+          "id": "09.02",
+          "area_id": "09",
+          "title": "Responder consultas internas sobre existencias",
+          "detail": "TIAP comprueba el inventario conectado y comunica cantidades y fecha de actualización, distinguiendo stock físico, reservado o no disponible cuando el sistema lo permite.",
+          "area": "Inventario, almacén, entregas y logística"
+        },
+        {
+          "id": "09.03",
+          "area_id": "09",
+          "title": "Preparar listas de preparación y embalaje",
+          "detail": "Para pedidos aprobados, TIAP prepara listas de almacén con productos, cantidades, ubicaciones y notas. El personal confirma lo recogido realmente.",
+          "area": "Inventario, almacén, entregas y logística"
+        },
+        {
+          "id": "09.04",
+          "area_id": "09",
+          "title": "Preparar documentación de transporte",
+          "detail": "TIAP reúne datos de pedidos y envíos para preparar albaranes, listas de contenido o etiquetas para revisión. Documentos aduaneros y específicos requieren integraciones y permisos adecuados.",
+          "area": "Inventario, almacén, entregas y logística"
+        },
+        {
+          "id": "09.05",
+          "area_id": "09",
+          "title": "Seguir las etapas de los envíos",
+          "detail": "TIAP consulta transportistas o avisos autorizados, actualiza estados y alerta a ventas si hay retrasos o entregas fallidas.",
+          "area": "Inventario, almacén, entregas y logística"
+        },
+        {
+          "id": "09.06",
+          "area_id": "09",
+          "title": "Investigar diferencias de inventario",
+          "detail": "TIAP compara existencias previstas y contadas, movimientos y pedidos recientes, y elabora un informe. No cambia saldos sin aprobación.",
+          "area": "Inventario, almacén, entregas y logística"
+        },
+        {
+          "id": "09.07",
+          "area_id": "09",
+          "title": "Preparar información para planificar rutas",
+          "detail": "Con un sistema compatible, TIAP reúne direcciones, franjas horarias y restricciones de carga, y propone rutas para que las valide el responsable de distribución.",
+          "area": "Inventario, almacén, entregas y logística"
+        },
+        {
+          "id": "09.08",
+          "area_id": "09",
+          "title": "Comparar plazos de proveedores con la demanda",
+          "detail": "TIAP relaciona los plazos reales de aprovisionamiento con los pedidos programados y el stock, detectando posibles faltas con antelación.",
+          "area": "Inventario, almacén, entregas y logística"
+        },
+        {
+          "id": "09.09",
+          "area_id": "09",
+          "title": "Preparar informes de actividad del almacén",
+          "detail": "Al final del día, TIAP resume pedidos preparados, tareas pendientes, avisos de stock, devoluciones e incidencias a partir de los registros reales.",
+          "area": "Inventario, almacén, entregas y logística"
+        },
+        {
+          "id": "09.10",
+          "area_id": "09",
+          "title": "Mantener referencias de embalaje y paletización",
+          "detail": "TIAP consulta formatos aprobados, unidades por caja y cajas por palé para preparar documentación coherente y detectar errores antes del envío.",
+          "area": "Inventario, almacén, entregas y logística"
+        }
+      ]
+    },
+    {
+      "id": "10",
+      "slug": "appointments-calendars-meetings-and-reservations",
+      "title": "Citas, calendarios, reuniones y reservas",
+      "count": 9,
+      "applications": [
+        {
+          "id": "10.01",
+          "area_id": "10",
+          "title": "Ofrecer horarios de cita disponibles",
+          "detail": "TIAP consulta calendarios y reglas de reserva autorizados, propone franjas realmente libres y confirma solo cuando la cita queda registrada.",
+          "area": "Citas, calendarios, reuniones y reservas"
+        },
+        {
+          "id": "10.02",
+          "area_id": "10",
+          "title": "Enviar confirmaciones y recordatorios",
+          "detail": "Después de registrar una cita, TIAP envía la confirmación aprobada con fecha, hora y lugar o enlace, y recuerda la cita según las reglas de la empresa.",
+          "area": "Citas, calendarios, reuniones y reservas"
+        },
+        {
+          "id": "10.03",
+          "area_id": "10",
+          "title": "Cambiar o cancelar citas",
+          "detail": "TIAP comprueba reservas y políticas aplicables, propone alternativas y actualiza el calendario tras recibir la confirmación requerida.",
+          "area": "Citas, calendarios, reuniones y reservas"
+        },
+        {
+          "id": "10.04",
+          "area_id": "10",
+          "title": "Preparar información antes de reuniones",
+          "detail": "TIAP reúne correos permitidos, notas del CRM, ofertas abiertas y cuestiones pendientes en una agenda breve para el empleado que asistirá.",
+          "area": "Citas, calendarios, reuniones y reservas"
+        },
+        {
+          "id": "10.05",
+          "area_id": "10",
+          "title": "Convertir notas de reunión en tareas",
+          "detail": "A partir de notas o grabaciones autorizadas, TIAP prepara un resumen, propone tareas, responsables y fechas y solicita confirmación antes de registrar compromisos.",
+          "area": "Citas, calendarios, reuniones y reservas"
+        },
+        {
+          "id": "10.06",
+          "area_id": "10",
+          "title": "Hacer seguimiento de acuerdos de reuniones",
+          "detail": "TIAP comprueba las tareas asignadas, recuerda vencimientos y envía al responsable un resumen de lo realizado y pendiente.",
+          "area": "Citas, calendarios, reuniones y reservas"
+        },
+        {
+          "id": "10.07",
+          "area_id": "10",
+          "title": "Coordinar recursos compartidos",
+          "detail": "TIAP gestiona solicitudes de salas, vehículos o equipos mediante agendas compatibles, comprobando disponibilidad y reglas para evitar conflictos.",
+          "area": "Citas, calendarios, reuniones y reservas"
+        },
+        {
+          "id": "10.08",
+          "area_id": "10",
+          "title": "Gestionar reservas de servicios",
+          "detail": "Para un taller, salón o consultoría, TIAP recoge servicio, duración, lugar y fecha preferida y registra la reserva mediante la herramienta autorizada.",
+          "area": "Citas, calendarios, reuniones y reservas"
+        },
+        {
+          "id": "10.09",
+          "area_id": "10",
+          "title": "Gestionar ausencias y listas de espera",
+          "detail": "Si una cita no se atiende o se cancela, TIAP prepara una nueva opción y ofrece el hueco disponible a personas en lista de espera según las reglas autorizadas.",
+          "area": "Citas, calendarios, reuniones y reservas"
+        }
+      ]
+    },
+    {
+      "id": "11",
+      "slug": "human-resources-and-employee-administration",
+      "title": "Recursos humanos y administración de personal",
+      "count": 10,
+      "applications": [
+        {
+          "id": "11.01",
+          "area_id": "11",
+          "title": "Redactar descripciones de puestos de trabajo",
+          "detail": "Con funciones y habilidades definidas por el responsable, TIAP prepara una oferta clara con el lenguaje aprobado y señala criterios ambiguos o potencialmente discriminatorios para revisión.",
+          "area": "Recursos humanos y administración de personal"
+        },
+        {
+          "id": "11.02",
+          "area_id": "11",
+          "title": "Organizar candidaturas recibidas",
+          "detail": "TIAP clasifica solicitudes según vacante y requisitos y prepara fichas para selección, respetando privacidad, conservación de datos y criterios justos.",
+          "area": "Recursos humanos y administración de personal"
+        },
+        {
+          "id": "11.03",
+          "area_id": "11",
+          "title": "Concertar entrevistas",
+          "detail": "Después de que selección elija candidatos, TIAP consulta agendas, propone fechas, envía invitaciones y registra confirmaciones y recordatorios permitidos.",
+          "area": "Recursos humanos y administración de personal"
+        },
+        {
+          "id": "11.04",
+          "area_id": "11",
+          "title": "Preparar listas de incorporación de empleados",
+          "detail": "Cuando RR. HH. confirma una contratación, TIAP reúne documentación, equipos, solicitudes de acceso y formación, y sigue los pasos pendientes sin conceder accesos sensibles por sí solo.",
+          "area": "Recursos humanos y administración de personal"
+        },
+        {
+          "id": "11.05",
+          "area_id": "11",
+          "title": "Responder dudas habituales de empleados",
+          "detail": "TIAP localiza formularios de vacaciones, políticas o procedimientos internos autorizados y deriva a RR. HH. los asuntos personales o contractuales.",
+          "area": "Recursos humanos y administración de personal"
+        },
+        {
+          "id": "11.06",
+          "area_id": "11",
+          "title": "Recopilar documentos de empleados de forma segura",
+          "detail": "TIAP solicita la documentación pendiente, registra lo recibido en ubicaciones permitidas y envía recordatorios conforme a las normas de privacidad.",
+          "area": "Recursos humanos y administración de personal"
+        },
+        {
+          "id": "11.07",
+          "area_id": "11",
+          "title": "Coordinar sesiones de formación",
+          "detail": "TIAP organiza calendarios, distribuye materiales aprobados, recopila asistencias reales y prepara recordatorios e informes para formación.",
+          "area": "Recursos humanos y administración de personal"
+        },
+        {
+          "id": "11.08",
+          "area_id": "11",
+          "title": "Tramitar solicitudes de vacaciones y horarios",
+          "detail": "TIAP comprueba campos de la solicitud, la envía al responsable designado y registra la decisión del jefe en el sistema correspondiente.",
+          "area": "Recursos humanos y administración de personal"
+        },
+        {
+          "id": "11.09",
+          "area_id": "11",
+          "title": "Controlar caducidad de certificados y formaciones",
+          "detail": "TIAP registra fechas de renovación, avisa con antelación y no considera válido un certificado sin documentación que lo demuestre.",
+          "area": "Recursos humanos y administración de personal"
+        },
+        {
+          "id": "11.10",
+          "area_id": "11",
+          "title": "Preparar comunicaciones internas al personal",
+          "detail": "TIAP transforma avisos o políticas aprobados en mensajes claros, organiza el envío a los equipos adecuados y registra confirmaciones cuando procede.",
+          "area": "Recursos humanos y administración de personal"
+        }
+      ]
+    },
+    {
+      "id": "12",
+      "slug": "projects-tasks-and-service-operations",
+      "title": "Proyectos, tareas y operaciones de servicio",
+      "count": 10,
+      "applications": [
+        {
+          "id": "12.01",
+          "area_id": "12",
+          "title": "Abrir órdenes de trabajo a partir de solicitudes",
+          "detail": "TIAP recoge dirección, tipo de servicio, fecha deseada y adjuntos de una petición y crea un registro inicial para el coordinador.",
+          "area": "Proyectos, tareas y operaciones de servicio"
+        },
+        {
+          "id": "12.02",
+          "area_id": "12",
+          "title": "Asignar solicitudes según reglas establecidas",
+          "detail": "TIAP propone equipo o responsable según zona, carga y especialidad conforme a reglas reales; los conflictos pasan al supervisor.",
+          "area": "Proyectos, tareas y operaciones de servicio"
+        },
+        {
+          "id": "12.03",
+          "area_id": "12",
+          "title": "Controlar plazos de servicios",
+          "detail": "TIAP compara incidencias y trabajos abiertos con plazos acordados y avisa antes de los vencimientos indicando qué necesita atención.",
+          "area": "Proyectos, tareas y operaciones de servicio"
+        },
+        {
+          "id": "12.04",
+          "area_id": "12",
+          "title": "Preparar órdenes de intervención",
+          "detail": "TIAP reúne datos de equipo, cliente, ubicación, problema y seguridad en una orden de trabajo para validación por el coordinador.",
+          "area": "Proyectos, tareas y operaciones de servicio"
+        },
+        {
+          "id": "12.05",
+          "area_id": "12",
+          "title": "Reunir pruebas de trabajos terminados",
+          "detail": "Cuando los técnicos envían notas y fotos, TIAP comprueba documentos necesarios, prepara el informe final y señala aprobaciones o piezas que faltan.",
+          "area": "Proyectos, tareas y operaciones de servicio"
+        },
+        {
+          "id": "12.06",
+          "area_id": "12",
+          "title": "Informar a clientes del avance de servicios",
+          "detail": "TIAP consulta estados verificados y envía actualizaciones autorizadas sobre programación, asignación o finalización, reduciendo consultas repetidas.",
+          "area": "Proyectos, tareas y operaciones de servicio"
+        },
+        {
+          "id": "12.07",
+          "area_id": "12",
+          "title": "Hacer seguimiento de tareas de proyectos",
+          "detail": "TIAP agrupa tareas pendientes por responsable y fecha, envía recordatorios y prepara una lista breve de incidencias para el jefe de proyecto.",
+          "area": "Proyectos, tareas y operaciones de servicio"
+        },
+        {
+          "id": "12.08",
+          "area_id": "12",
+          "title": "Coordinar servicios recurrentes",
+          "detail": "Para mantenimientos periódicos, TIAP identifica fechas siguientes, prepara órdenes y solicita confirmar recursos y disponibilidad del cliente.",
+          "area": "Proyectos, tareas y operaciones de servicio"
+        },
+        {
+          "id": "12.09",
+          "area_id": "12",
+          "title": "Preparar informes de avance de proyectos",
+          "detail": "TIAP reúne hitos completados, tareas abiertas, dependencias y riesgos de registros conectados y señala decisiones pendientes.",
+          "area": "Proyectos, tareas y operaciones de servicio"
+        },
+        {
+          "id": "12.10",
+          "area_id": "12",
+          "title": "Gestionar solicitudes internas de soporte",
+          "detail": "TIAP registra peticiones de material, acceso, equipos o ayuda administrativa, las envía al departamento correcto e informa al solicitante de los cambios.",
+          "area": "Proyectos, tareas y operaciones de servicio"
+        }
+      ]
+    },
+    {
+      "id": "13",
+      "slug": "industry-production-quality-and-maintenance",
+      "title": "Industria, producción, calidad y mantenimiento",
+      "count": 10,
+      "applications": [
+        {
+          "id": "13.01",
+          "area_id": "13",
+          "title": "Resumir la producción diaria",
+          "detail": "TIAP reúne partes de turno, unidades producidas, paradas y mermas registradas y prepara para el responsable un resumen con diferencias frente al objetivo.",
+          "area": "Industria, producción, calidad y mantenimiento"
+        },
+        {
+          "id": "13.02",
+          "area_id": "13",
+          "title": "Registrar una incidencia de mantenimiento",
+          "detail": "Ante una alarma o aviso, TIAP abre una incidencia con máquina, síntomas, hora, foto e historial y avisa al técnico. No controla maquinaria peligrosa sin diseño y autorización específicos.",
+          "area": "Industria, producción, calidad y mantenimiento"
+        },
+        {
+          "id": "13.03",
+          "area_id": "13",
+          "title": "Recordar el mantenimiento preventivo",
+          "detail": "TIAP revisa el calendario, las horas de uso y los intervalos registrados, prepara próximos trabajos y señala inspecciones vencidas.",
+          "area": "Industria, producción, calidad y mantenimiento"
+        },
+        {
+          "id": "13.04",
+          "area_id": "13",
+          "title": "Seguir necesidades de repuestos",
+          "detail": "A partir de una incidencia validada, TIAP identifica la referencia de la pieza, comprueba existencias y prepara una solicitud de compra o aviso al almacén.",
+          "area": "Industria, producción, calidad y mantenimiento"
+        },
+        {
+          "id": "13.05",
+          "area_id": "13",
+          "title": "Reunir documentación de control de calidad",
+          "detail": "TIAP organiza mediciones, registros de lotes y certificados aprobados, comprueba los datos obligatorios y prepara una carpeta trazable para calidad.",
+          "area": "Industria, producción, calidad y mantenimiento"
+        },
+        {
+          "id": "13.06",
+          "area_id": "13",
+          "title": "Avisar sobre mediciones fuera de tolerancia",
+          "detail": "Con datos calibrados y conectados adecuadamente, TIAP compara resultados con límites definidos por la empresa y avisa al técnico. Las acciones de seguridad siguen los procedimientos de planta.",
+          "area": "Industria, producción, calidad y mantenimiento"
+        },
+        {
+          "id": "13.07",
+          "area_id": "13",
+          "title": "Ayudar a localizar la trazabilidad de lotes",
+          "detail": "Con un número de lote, TIAP encuentra fechas de producción, registros, lotes de proveedores y envíos vinculados para el equipo autorizado.",
+          "area": "Industria, producción, calidad y mantenimiento"
+        },
+        {
+          "id": "13.08",
+          "area_id": "13",
+          "title": "Preparar el relevo entre turnos",
+          "detail": "TIAP reúne notas de operarios, trabajos pendientes, defectos y estado de mantenimiento en un informe claro para el siguiente turno.",
+          "area": "Industria, producción, calidad y mantenimiento"
+        },
+        {
+          "id": "13.09",
+          "area_id": "13",
+          "title": "Organizar procedimientos de trabajo",
+          "detail": "TIAP ayuda a localizar instrucciones y manuales vigentes y señala apartados relevantes, sin sustituir la formación ni la supervisión de seguridad.",
+          "area": "Industria, producción, calidad y mantenimiento"
+        },
+        {
+          "id": "13.10",
+          "area_id": "13",
+          "title": "Controlar consumos y eficiencia",
+          "detail": "TIAP combina consumos autorizados de energía, agua y materiales con cifras de producción para analizar tendencias y señalar anomalías al equipo técnico.",
+          "area": "Industria, producción, calidad y mantenimiento"
+        }
+      ]
+    },
+    {
+      "id": "14",
+      "slug": "research-knowledge-and-internal-information",
+      "title": "Investigación, conocimiento e información interna",
+      "count": 10,
+      "applications": [
+        {
+          "id": "14.01",
+          "area_id": "14",
+          "title": "Responder usando documentos de la empresa",
+          "detail": "TIAP consulta catálogos, manuales y políticas aprobados, cita la fuente correspondiente y avisa cuando no encuentra una respuesta fiable.",
+          "area": "Investigación, conocimiento e información interna"
+        },
+        {
+          "id": "14.02",
+          "area_id": "14",
+          "title": "Investigar un nuevo mercado",
+          "detail": "TIAP reúne fuentes públicas sobre una región o sector, identifica competidores, compradores, canales y obstáculos y prepara un informe con enlaces.",
+          "area": "Investigación, conocimiento e información interna"
+        },
+        {
+          "id": "14.03",
+          "area_id": "14",
+          "title": "Comparar posibles proveedores o socios",
+          "detail": "TIAP reúne información pública y aportada por la empresa, la evalúa según criterios acordados y muestra diferencias, dudas y preguntas para la decisión.",
+          "area": "Investigación, conocimiento e información interna"
+        },
+        {
+          "id": "14.04",
+          "area_id": "14",
+          "title": "Vigilar novedades del sector",
+          "detail": "Periódicamente, TIAP consulta fuentes permitidas sobre clientes, productos o competencia y prepara resúmenes con enlaces originales.",
+          "area": "Investigación, conocimiento e información interna"
+        },
+        {
+          "id": "14.05",
+          "area_id": "14",
+          "title": "Resumir informes extensos",
+          "detail": "TIAP extrae conclusiones de contratos, informes técnicos o estudios largos, organiza un resumen y señala las páginas originales para comprobarlo.",
+          "area": "Investigación, conocimiento e información interna"
+        },
+        {
+          "id": "14.06",
+          "area_id": "14",
+          "title": "Comparar versiones de documentos",
+          "detail": "Ante una nueva versión de contrato, política o ficha técnica, TIAP identifica cambios de texto, fechas, cifras y condiciones y prepara una lista para revisión.",
+          "area": "Investigación, conocimiento e información interna"
+        },
+        {
+          "id": "14.07",
+          "area_id": "14",
+          "title": "Crear una biblioteca de preguntas frecuentes",
+          "detail": "TIAP reúne consultas repetidas, respuestas aprobadas y conocimiento interno, los ordena y señala lagunas o contradicciones al responsable.",
+          "area": "Investigación, conocimiento e información interna"
+        },
+        {
+          "id": "14.08",
+          "area_id": "14",
+          "title": "Preparar investigación antes de reuniones",
+          "detail": "Sobre una empresa o tema, TIAP combina registros internos permitidos y contexto público en una ficha con antecedentes, fechas, dudas y fuentes.",
+          "area": "Investigación, conocimiento e información interna"
+        },
+        {
+          "id": "14.09",
+          "area_id": "14",
+          "title": "Encontrar el origen de una cifra",
+          "detail": "Si se cuestiona una cifra de ventas u oferta, TIAP localiza los registros, cálculos y fechas que la justifican para poder comprobarla.",
+          "area": "Investigación, conocimiento e información interna"
+        },
+        {
+          "id": "14.10",
+          "area_id": "14",
+          "title": "Mantener actualizada la base de conocimientos",
+          "detail": "TIAP detecta manuales, tarifas o instrucciones nuevas aprobadas, propone actualizaciones y avisa sobre versiones contradictorias u obsoletas.",
+          "area": "Investigación, conocimiento e información interna"
+        }
+      ]
+    },
+    {
+      "id": "15",
+      "slug": "management-reporting-and-business-intelligence",
+      "title": "Informes de dirección e inteligencia empresarial",
+      "count": 10,
+      "applications": [
+        {
+          "id": "15.01",
+          "area_id": "15",
+          "title": "Preparar un resumen ejecutivo diario",
+          "detail": "TIAP reúne ventas, pedidos, incidencias y datos operativos autorizados, los compara con objetivos y resume qué ha cambiado desde ayer.",
+          "area": "Informes de dirección e inteligencia empresarial"
+        },
+        {
+          "id": "15.02",
+          "area_id": "15",
+          "title": "Elaborar un informe semanal de resultados",
+          "detail": "TIAP combina datos de varios sistemas, prepara tablas o gráficos y explica cambios importantes, problemas pendientes y decisiones solicitadas a dirección.",
+          "area": "Informes de dirección e inteligencia empresarial"
+        },
+        {
+          "id": "15.03",
+          "area_id": "15",
+          "title": "Analizar la rentabilidad de clientes",
+          "detail": "Con datos fiables de ingresos y costes, TIAP compara la contribución por cliente o producto, indica supuestos y destaca cuentas para revisar.",
+          "area": "Informes de dirección e inteligencia empresarial"
+        },
+        {
+          "id": "15.04",
+          "area_id": "15",
+          "title": "Detectar actividades empresariales inusuales",
+          "detail": "TIAP compara datos con umbrales o tendencias acordadas y señala devoluciones, gastos, cancelaciones o retrasos anómalos para investigación.",
+          "area": "Informes de dirección e inteligencia empresarial"
+        },
+        {
+          "id": "15.05",
+          "area_id": "15",
+          "title": "Preparar previsiones de ventas",
+          "detail": "TIAP combina oportunidades, pedidos confirmados y supuestos aprobados en una proyección señalada como previsión, mostrando la incertidumbre sin prometer resultados.",
+          "area": "Informes de dirección e inteligencia empresarial"
+        },
+        {
+          "id": "15.06",
+          "area_id": "15",
+          "title": "Seguir captación y fidelización de clientes",
+          "detail": "TIAP analiza datos autorizados del CRM para informar sobre nuevos clientes, compras repetidas, inactividad y conversión, utilizando definiciones estables.",
+          "area": "Informes de dirección e inteligencia empresarial"
+        },
+        {
+          "id": "15.07",
+          "area_id": "15",
+          "title": "Vigilar la capacidad operativa",
+          "detail": "TIAP compara carga prevista, reservas o producción con la capacidad registrada de personas o equipos y advierte de posibles sobrecargas.",
+          "area": "Informes de dirección e inteligencia empresarial"
+        },
+        {
+          "id": "15.08",
+          "area_id": "15",
+          "title": "Explicar cambios en los gastos",
+          "detail": "TIAP clasifica gastos autorizados, muestra aumentos frente a periodos o presupuestos y enlaza las operaciones que los sustentan.",
+          "area": "Informes de dirección e inteligencia empresarial"
+        },
+        {
+          "id": "15.09",
+          "area_id": "15",
+          "title": "Comparar resultados entre sedes o territorios",
+          "detail": "TIAP reúne datos equivalentes de distintas ubicaciones y compara actividad, ventas o servicios, advirtiendo sobre diferencias de calidad de datos.",
+          "area": "Informes de dirección e inteligencia empresarial"
+        },
+        {
+          "id": "15.10",
+          "area_id": "15",
+          "title": "Preparar un informe solo de excepciones",
+          "detail": "TIAP aplica reglas aprobadas y comunica únicamente asuntos que requieren acción: autorizaciones faltantes, plazos, desviaciones o clientes urgentes sin respuesta.",
+          "area": "Informes de dirección e inteligencia empresarial"
+        }
+      ]
+    },
+    {
+      "id": "16",
+      "slug": "gestor-as-accountants-law-firms-and-professional-offices",
+      "title": "Gestorías, asesorías, despachos jurídicos y profesionales",
+      "count": 10,
+      "applications": [
+        {
+          "id": "16.01",
+          "area_id": "16",
+          "title": "Solicitar documentación pendiente a clientes",
+          "detail": "La gestoría indica qué documentos necesita. TIAP revisa registros, detecta faltantes, envía solicitudes personalizadas autorizadas y registra lo recibido.",
+          "area": "Gestorías, asesorías, despachos jurídicos y profesionales"
+        },
+        {
+          "id": "16.02",
+          "area_id": "16",
+          "title": "Clasificar facturas y recibos por cliente",
+          "detail": "TIAP identifica cliente y periodo, extrae importes y guarda los documentos en el expediente correspondiente, marcando atribuciones dudosas o archivos ilegibles.",
+          "area": "Gestorías, asesorías, despachos jurídicos y profesionales"
+        },
+        {
+          "id": "16.03",
+          "area_id": "16",
+          "title": "Preparar la incorporación de nuevos clientes",
+          "detail": "Tras aceptar un cliente, TIAP envía listas adecuadas de identificación, autorizaciones y documentos del servicio, registra respuestas y avisa de lo pendiente.",
+          "area": "Gestorías, asesorías, despachos jurídicos y profesionales"
+        },
+        {
+          "id": "16.04",
+          "area_id": "16",
+          "title": "Mantener calendarios de presentación y renovaciones",
+          "detail": "TIAP controla fechas por cliente, recuerda plazos y señala expedientes incompletos; las obligaciones fiscales o legales que requieren criterio quedan en manos profesionales.",
+          "area": "Gestorías, asesorías, despachos jurídicos y profesionales"
+        },
+        {
+          "id": "16.05",
+          "area_id": "16",
+          "title": "Organizar expedientes profesionales",
+          "detail": "TIAP vincula comunicaciones, documentos, notas y fechas al cliente y asunto correctos en el sistema aprobado, respetando confidencialidad y permisos.",
+          "area": "Gestorías, asesorías, despachos jurídicos y profesionales"
+        },
+        {
+          "id": "16.06",
+          "area_id": "16",
+          "title": "Redactar actualizaciones habituales para clientes",
+          "detail": "Con estados verificados y plantillas aprobadas, TIAP prepara mensajes claros de documentos, citas y trámites. El profesional revisa asesoramiento y asuntos delicados.",
+          "area": "Gestorías, asesorías, despachos jurídicos y profesionales"
+        },
+        {
+          "id": "16.07",
+          "area_id": "16",
+          "title": "Resumir cambios en documentos del cliente",
+          "detail": "TIAP compara contratos y documentos corporativos, presenta cláusulas, fechas, nombres o cifras cambiados para valoración profesional, sin sustituir al jurista.",
+          "area": "Gestorías, asesorías, despachos jurídicos y profesionales"
+        },
+        {
+          "id": "16.08",
+          "area_id": "16",
+          "title": "Coordinar citas de clientes",
+          "detail": "TIAP gestiona peticiones de reunión, consulta la agenda del asesor adecuado, confirma citas y prepara la lista de documentos pendientes.",
+          "area": "Gestorías, asesorías, despachos jurídicos y profesionales"
+        },
+        {
+          "id": "16.09",
+          "area_id": "16",
+          "title": "Preparar una visión del trabajo de varios clientes",
+          "detail": "TIAP agrega tareas, documentación pendiente y plazos internos de expedientes autorizados, sin compartir información confidencial entre clientes.",
+          "area": "Gestorías, asesorías, despachos jurídicos y profesionales"
+        },
+        {
+          "id": "16.10",
+          "area_id": "16",
+          "title": "Reunir pruebas para revisión profesional",
+          "detail": "TIAP organiza correspondencia, justificantes, cálculos y listas de control en un expediente ordenado para facilitar la validación del contable, abogado o asesor.",
+          "area": "Gestorías, asesorías, despachos jurídicos y profesionales"
+        }
+      ]
+    },
+    {
+      "id": "17",
+      "slug": "hotels-restaurants-and-hospitality",
+      "title": "Hoteles, restaurantes y hostelería",
+      "count": 10,
+      "applications": [
+        {
+          "id": "17.01",
+          "area_id": "17",
+          "title": "Atender consultas de reserva directas",
+          "detail": "TIAP consulta disponibilidad e información aprobada para responder sobre fechas, habitaciones, accesibilidad o mesas, y confirma reservas solo cuando el sistema las registra correctamente.",
+          "area": "Hoteles, restaurantes y hostelería"
+        },
+        {
+          "id": "17.02",
+          "area_id": "17",
+          "title": "Preparar mensajes antes de la llegada",
+          "detail": "Con una reserva confirmada, TIAP envía información aprobada sobre entrada, aparcamiento, accesos, instalaciones y documentación en el idioma compatible del huésped.",
+          "area": "Hoteles, restaurantes y hostelería"
+        },
+        {
+          "id": "17.03",
+          "area_id": "17",
+          "title": "Coordinar consultas de grupos y eventos",
+          "detail": "TIAP recoge participantes, fecha, necesidades técnicas y presupuesto para reuniones o celebraciones, y prepara una ficha y propuesta inicial para el responsable.",
+          "area": "Hoteles, restaurantes y hostelería"
+        },
+        {
+          "id": "17.04",
+          "area_id": "17",
+          "title": "Responder de forma coherente a preguntas de restaurantes",
+          "detail": "TIAP facilita horarios verificados, reglas de reserva, carta y contactos. Las dudas sobre alergias que requieren garantías pasan al personal cualificado.",
+          "area": "Hoteles, restaurantes y hostelería"
+        },
+        {
+          "id": "17.05",
+          "area_id": "17",
+          "title": "Organizar respuestas a reseñas",
+          "detail": "TIAP agrupa opiniones por temas y redacta respuestas corteses y personalizadas basadas en hechos, derivando reclamaciones y compensaciones al responsable.",
+          "area": "Hoteles, restaurantes y hostelería"
+        },
+        {
+          "id": "17.06",
+          "area_id": "17",
+          "title": "Hacer seguimiento después de una estancia o comida",
+          "detail": "Por canales permitidos, TIAP envía agradecimientos o solicitudes de opinión y registra las respuestas, respetando consentimientos y preferencias.",
+          "area": "Hoteles, restaurantes y hostelería"
+        },
+        {
+          "id": "17.07",
+          "area_id": "17",
+          "title": "Coordinar cancelaciones y listas de espera",
+          "detail": "Al cancelarse una reserva en un sistema compatible, TIAP actualiza el registro y puede ofrecer la plaza libre a clientes en espera según las reglas aprobadas.",
+          "area": "Hoteles, restaurantes y hostelería"
+        },
+        {
+          "id": "17.08",
+          "area_id": "17",
+          "title": "Resumir compras de cocina y proveedores",
+          "detail": "TIAP reúne solicitudes autorizadas, comprueba referencias y cantidades y prepara pedidos de compra consolidados para el hotel o restaurante.",
+          "area": "Hoteles, restaurantes y hostelería"
+        },
+        {
+          "id": "17.09",
+          "area_id": "17",
+          "title": "Preparar informes para cambios de turno",
+          "detail": "TIAP reúne llegadas, salidas, reservas, solicitudes especiales e incidencias verificadas en un resumen breve de recepción o servicio.",
+          "area": "Hoteles, restaurantes y hostelería"
+        },
+        {
+          "id": "17.10",
+          "area_id": "17",
+          "title": "Atender huéspedes en varios idiomas",
+          "detail": "TIAP traduce información aprobada, responde consultas habituales en idiomas compatibles y deriva quejas delicadas o asuntos de seguridad a empleados.",
+          "area": "Hoteles, restaurantes y hostelería"
+        }
+      ]
+    },
+    {
+      "id": "18",
+      "slug": "shops-retail-and-e-commerce",
+      "title": "Comercio, tiendas y comercio electrónico",
+      "count": 10,
+      "applications": [
+        {
+          "id": "18.01",
+          "area_id": "18",
+          "title": "Responder preguntas sobre productos online",
+          "detail": "TIAP consulta el catálogo y stock aprobados para responder sobre medidas, compatibilidad, disponibilidad y entrega, indicando cuando faltan datos.",
+          "area": "Comercio, tiendas y comercio electrónico"
+        },
+        {
+          "id": "18.02",
+          "area_id": "18",
+          "title": "Mantener fichas de productos en tiendas online",
+          "detail": "TIAP redacta descripciones, especificaciones y traducciones coherentes con datos aprobados, y prepara los cambios para revisión antes de publicar.",
+          "area": "Comercio, tiendas y comercio electrónico"
+        },
+        {
+          "id": "18.03",
+          "area_id": "18",
+          "title": "Ayudar con devoluciones de clientes",
+          "detail": "TIAP vincula la solicitud al pedido, revisa la política de la tienda, recoge documentos y crea el expediente sin emitir reembolsos fuera de sus permisos.",
+          "area": "Comercio, tiendas y comercio electrónico"
+        },
+        {
+          "id": "18.04",
+          "area_id": "18",
+          "title": "Responder mensajes de marketplaces",
+          "detail": "Mediante integraciones compatibles, TIAP clasifica consultas y prepara o envía respuestas autorizadas conforme a las normas del marketplace y la tienda.",
+          "area": "Comercio, tiendas y comercio electrónico"
+        },
+        {
+          "id": "18.05",
+          "area_id": "18",
+          "title": "Recuperar compras abandonadas cuando sea legal",
+          "detail": "Con permisos y datos válidos, TIAP prepara mensajes permitidos sobre carritos no finalizados, respetando bajas y límites de comunicación.",
+          "area": "Comercio, tiendas y comercio electrónico"
+        },
+        {
+          "id": "18.06",
+          "area_id": "18",
+          "title": "Detectar diferencias en catálogos y precios",
+          "detail": "TIAP compara datos maestros con los canales de venta y señala tarifas incoherentes, fotos ausentes, descripciones erróneas o productos no disponibles.",
+          "area": "Comercio, tiendas y comercio electrónico"
+        },
+        {
+          "id": "18.07",
+          "area_id": "18",
+          "title": "Preparar materiales de campañas promocionales",
+          "detail": "Para ofertas aprobadas, TIAP prepara correos, textos para banners, selecciones de productos y calendario, verificando descuentos y stock documentados.",
+          "area": "Comercio, tiendas y comercio electrónico"
+        },
+        {
+          "id": "18.08",
+          "area_id": "18",
+          "title": "Analizar compras de clientes repetidores",
+          "detail": "TIAP resume frecuencia de compra, categorías preferidas y clientes inactivos a partir de datos autorizados para apoyar acciones de fidelización.",
+          "area": "Comercio, tiendas y comercio electrónico"
+        },
+        {
+          "id": "18.09",
+          "area_id": "18",
+          "title": "Coordinar avisos de preparación y entrega",
+          "detail": "TIAP consulta los registros de almacén y transporte de pedidos aceptados y comunica estados o avisa ante incidencias.",
+          "area": "Comercio, tiendas y comercio electrónico"
+        },
+        {
+          "id": "18.10",
+          "area_id": "18",
+          "title": "Reunir consultas de varios canales",
+          "detail": "TIAP centraliza solicitudes de correos, formularios, chats y marketplaces autorizados en una cola única para reducir pérdidas y duplicidades.",
+          "area": "Comercio, tiendas y comercio electrónico"
+        }
+      ]
+    },
+    {
+      "id": "19",
+      "slug": "real-estate-rentals-and-property-management",
+      "title": "Inmobiliarias, alquileres y gestión de propiedades",
+      "count": 9,
+      "applications": [
+        {
+          "id": "19.01",
+          "area_id": "19",
+          "title": "Calificar consultas inmobiliarias",
+          "detail": "TIAP recoge presupuesto, zona, tipo de inmueble, plazos y preferencias de contacto y registra el interés de comprador o inquilino en el CRM.",
+          "area": "Inmobiliarias, alquileres y gestión de propiedades"
+        },
+        {
+          "id": "19.02",
+          "area_id": "19",
+          "title": "Relacionar clientes con inmuebles disponibles",
+          "detail": "TIAP compara requisitos con la cartera autorizada, crea una selección y explica coincidencias sin inventar propiedades inexistentes.",
+          "area": "Inmobiliarias, alquileres y gestión de propiedades"
+        },
+        {
+          "id": "19.03",
+          "area_id": "19",
+          "title": "Concertar visitas a inmuebles",
+          "detail": "TIAP consulta agendas de agentes, propone horarios y confirma visitas solo tras quedar registradas en el sistema de reservas.",
+          "area": "Inmobiliarias, alquileres y gestión de propiedades"
+        },
+        {
+          "id": "19.04",
+          "area_id": "19",
+          "title": "Preparar descripciones de inmuebles",
+          "detail": "Con datos verificados y fotos aprobadas, TIAP redacta anuncios para webs y portales. La agencia revisa afirmaciones legalmente relevantes y la publicación.",
+          "area": "Inmobiliarias, alquileres y gestión de propiedades"
+        },
+        {
+          "id": "19.05",
+          "area_id": "19",
+          "title": "Recopilar documentos de operaciones inmobiliarias",
+          "detail": "TIAP solicita documentos necesarios, registra lo recibido y señala faltantes o incoherencias con seguridad adecuada para datos personales y financieros.",
+          "area": "Inmobiliarias, alquileres y gestión de propiedades"
+        },
+        {
+          "id": "19.06",
+          "area_id": "19",
+          "title": "Registrar avisos de mantenimiento de inquilinos",
+          "detail": "TIAP recibe incidencias como fugas o fallos de calefacción, recoge ubicación, urgencia, contacto y fotos, y avisa al administrador o profesional autorizado.",
+          "area": "Inmobiliarias, alquileres y gestión de propiedades"
+        },
+        {
+          "id": "19.07",
+          "area_id": "19",
+          "title": "Controlar fechas y renovaciones de alquileres",
+          "detail": "TIAP registra fechas contractuales y avisos acordados, recuerda plazos al agente y prepara borradores para revisión legal cuando procede.",
+          "area": "Inmobiliarias, alquileres y gestión de propiedades"
+        },
+        {
+          "id": "19.08",
+          "area_id": "19",
+          "title": "Organizar informes para propietarios",
+          "detail": "TIAP reúne ocupación, mantenimiento, cobros y asuntos pendientes en informes periódicos, diferenciando pagos recibidos de importes aún debidos.",
+          "area": "Inmobiliarias, alquileres y gestión de propiedades"
+        },
+        {
+          "id": "19.09",
+          "area_id": "19",
+          "title": "Investigar anuncios del mercado local",
+          "detail": "TIAP compara ofertas públicas permitidas y características de inmuebles y prepara informes, diferenciando precios anunciados de operaciones realmente cerradas.",
+          "area": "Inmobiliarias, alquileres y gestión de propiedades"
+        }
+      ]
+    },
+    {
+      "id": "20",
+      "slug": "clinics-and-appointment-based-care-businesses-administration-only",
+      "title": "Clínicas y servicios con cita — solo administración",
+      "count": 9,
+      "applications": [
+        {
+          "id": "20.01",
+          "area_id": "20",
+          "title": "Gestionar solicitudes administrativas de citas clínicas",
+          "detail": "TIAP recoge tipo de cita, centro y horario preferido y consulta agendas autorizadas sin diagnosticar ni dar consejos clínicos.",
+          "area": "Clínicas y servicios con cita — solo administración"
+        },
+        {
+          "id": "20.02",
+          "area_id": "20",
+          "title": "Enviar recordatorios e instrucciones de visita",
+          "detail": "TIAP envía información logística aprobada sobre hora, acceso y documentos por canales protegidos y solo con los datos necesarios.",
+          "area": "Clínicas y servicios con cita — solo administración"
+        },
+        {
+          "id": "20.03",
+          "area_id": "20",
+          "title": "Coordinar cancelaciones y listas de espera clínicas",
+          "detail": "Al anularse una cita, TIAP actualiza el sistema y puede ofrecer el hueco a pacientes en espera conforme a las reglas de la consulta.",
+          "area": "Clínicas y servicios con cita — solo administración"
+        },
+        {
+          "id": "20.04",
+          "area_id": "20",
+          "title": "Comprobar formularios administrativos incompletos",
+          "detail": "TIAP verifica la presencia de datos de contacto, seguros o consentimientos y señala omisiones a administración, sin interpretar información médica.",
+          "area": "Clínicas y servicios con cita — solo administración"
+        },
+        {
+          "id": "20.05",
+          "area_id": "20",
+          "title": "Responder preguntas no clínicas de la consulta",
+          "detail": "TIAP informa sobre horarios, accesos, pagos y citas; las preguntas médicas, síntomas o urgencias se remiten a personal sanitario o emergencias.",
+          "area": "Clínicas y servicios con cita — solo administración"
+        },
+        {
+          "id": "20.06",
+          "area_id": "20",
+          "title": "Derivar mensajes de pacientes al empleado correcto",
+          "detail": "TIAP distingue gestiones de facturación, agenda, documentación y asuntos clínicos y transmite información sensible por canales seguros aprobados.",
+          "area": "Clínicas y servicios con cita — solo administración"
+        },
+        {
+          "id": "20.07",
+          "area_id": "20",
+          "title": "Organizar documentos administrativos de facturación clínica",
+          "detail": "TIAP relaciona servicios administrativos, facturas y pagos, comprueba datos faltantes y prepara revisiones para el equipo de facturación.",
+          "area": "Clínicas y servicios con cita — solo administración"
+        },
+        {
+          "id": "20.08",
+          "area_id": "20",
+          "title": "Preparar informes de carga administrativa clínica",
+          "detail": "TIAP resume citas, cancelaciones, solicitudes pendientes y retrasos usando datos autorizados y minimizados adecuadamente.",
+          "area": "Clínicas y servicios con cita — solo administración"
+        },
+        {
+          "id": "20.09",
+          "area_id": "20",
+          "title": "Apoyar una recepción multilingüe en centros sanitarios",
+          "detail": "TIAP atiende gestiones rutinarias de citas en idiomas compatibles, dejando seguridad del paciente, consentimiento médico y decisiones clínicas a profesionales.",
+          "area": "Clínicas y servicios con cita — solo administración"
+        }
+      ]
+    },
+    {
+      "id": "21",
+      "slug": "schools-training-centers-and-member-organizations",
+      "title": "Centros educativos, formación y asociaciones",
+      "count": 8,
+      "applications": [
+        {
+          "id": "21.01",
+          "area_id": "21",
+          "title": "Responder consultas sobre cursos o asociaciones",
+          "detail": "TIAP consulta programas, fechas, cuotas y requisitos aprobados y responde preguntas habituales, trasladando los casos especiales a administración.",
+          "area": "Centros educativos, formación y asociaciones"
+        },
+        {
+          "id": "21.02",
+          "area_id": "21",
+          "title": "Ayudar a inscribirse",
+          "detail": "TIAP solicita formularios, comprueba los datos faltantes y prepara la inscripción en el sistema, dejando la admisión definitiva al personal autorizado.",
+          "area": "Centros educativos, formación y asociaciones"
+        },
+        {
+          "id": "21.03",
+          "area_id": "21",
+          "title": "Coordinar calendarios de cursos",
+          "detail": "TIAP publica horarios aprobados, comprueba aulas y profesores registrados y comunica cambios de programación autorizados.",
+          "area": "Centros educativos, formación y asociaciones"
+        },
+        {
+          "id": "21.04",
+          "area_id": "21",
+          "title": "Enviar recordatorios de clases y eventos",
+          "detail": "TIAP utiliza listas y horarios autorizados para enviar avisos, indicaciones de acceso y cambios aprobados a participantes.",
+          "area": "Centros educativos, formación y asociaciones"
+        },
+        {
+          "id": "21.05",
+          "area_id": "21",
+          "title": "Preparar resúmenes de materiales formativos",
+          "detail": "A partir de documentos aprobados por el profesor, TIAP prepara apuntes, preguntas y ejercicios para su revisión, sin sustituir la evaluación docente.",
+          "area": "Centros educativos, formación y asociaciones"
+        },
+        {
+          "id": "21.06",
+          "area_id": "21",
+          "title": "Ayudar en la emisión de certificados",
+          "detail": "TIAP comprueba asistencia o finalización en registros autorizados y prepara o tramita certificados según el proceso de emisión aprobado.",
+          "area": "Centros educativos, formación y asociaciones"
+        },
+        {
+          "id": "21.07",
+          "area_id": "21",
+          "title": "Coordinar renovaciones de asociaciones",
+          "detail": "TIAP controla vencimientos de cuotas y registros de pago autorizados, prepara recordatorios y avisa cuando datos o requisitos necesitan revisión.",
+          "area": "Centros educativos, formación y asociaciones"
+        },
+        {
+          "id": "21.08",
+          "area_id": "21",
+          "title": "Gestionar inscripciones a eventos",
+          "detail": "TIAP recibe solicitudes, confirma plazas a través del sistema conectado, envía instrucciones y prepara listas actualizadas de asistentes.",
+          "area": "Centros educativos, formación y asociaciones"
+        }
+      ]
+    },
+    {
+      "id": "22",
+      "slug": "international-business-and-multilingual-operations",
+      "title": "Negocios internacionales y operaciones multilingües",
+      "count": 9,
+      "applications": [
+        {
+          "id": "22.01",
+          "area_id": "22",
+          "title": "Responder consultas de clientes internacionales",
+          "detail": "TIAP interpreta mensajes en idiomas compatibles, comprueba datos de la empresa y prepara respuestas culturalmente adecuadas, señalando dudas o condiciones al responsable.",
+          "area": "Negocios internacionales y operaciones multilingües"
+        },
+        {
+          "id": "22.02",
+          "area_id": "22",
+          "title": "Traducir documentos comerciales de forma coherente",
+          "detail": "TIAP utiliza un glosario aprobado para traducir catálogos, ofertas y correos, manteniendo nombres de productos y especificaciones. Los contratos importantes requieren revisión especializada.",
+          "area": "Negocios internacionales y operaciones multilingües"
+        },
+        {
+          "id": "22.03",
+          "area_id": "22",
+          "title": "Coordinar consultas a proveedores extranjeros",
+          "detail": "TIAP reúne especificaciones, certificaciones, cantidades, Incoterms y destino en solicitudes claras y organiza respuestas de proveedores entre idiomas y zonas horarias.",
+          "area": "Negocios internacionales y operaciones multilingües"
+        },
+        {
+          "id": "22.04",
+          "area_id": "22",
+          "title": "Preparar documentación de exportación",
+          "detail": "Con datos fiables, TIAP redacta facturas comerciales, listas de embalaje y documentos de envío. La clasificación aduanera y obligaciones legales pasan a especialistas.",
+          "area": "Negocios internacionales y operaciones multilingües"
+        },
+        {
+          "id": "22.05",
+          "area_id": "22",
+          "title": "Comprobar consultas comerciales internacionales",
+          "detail": "Antes de transmitir una oportunidad de exportación, TIAP revisa destino, comprador, cantidades, embalaje, fechas y condiciones de entrega para detectar datos faltantes.",
+          "area": "Negocios internacionales y operaciones multilingües"
+        },
+        {
+          "id": "22.06",
+          "area_id": "22",
+          "title": "Coordinar reuniones entre zonas horarias",
+          "detail": "TIAP compara disponibilidades en las zonas horarias configuradas, propone horarios y envía invitaciones con la hora local correcta.",
+          "area": "Negocios internacionales y operaciones multilingües"
+        },
+        {
+          "id": "22.07",
+          "area_id": "22",
+          "title": "Preparar comparativas de distribuidores",
+          "detail": "TIAP compara posibles distribuidores por territorio, cobertura, cartera y condiciones con datos públicos y propuestas, diferenciando pruebas de afirmaciones comerciales.",
+          "area": "Negocios internacionales y operaciones multilingües"
+        },
+        {
+          "id": "22.08",
+          "area_id": "22",
+          "title": "Adaptar páginas de productos para otros países",
+          "detail": "TIAP prepara fichas y preguntas frecuentes en otros idiomas a partir de información aprobada y señala términos que requieren revisión legal, cultural o técnica.",
+          "area": "Negocios internacionales y operaciones multilingües"
+        },
+        {
+          "id": "22.09",
+          "area_id": "22",
+          "title": "Coordinar comunicaciones posventa internacionales",
+          "detail": "TIAP relaciona quejas, envíos y documentos, traduce información rutinaria y deriva disputas contractuales, de calidad o aduaneras a especialistas.",
+          "area": "Negocios internacionales y operaciones multilingües"
+        }
+      ]
+    },
+    {
+      "id": "23",
+      "slug": "internal-it-support-and-connected-business-systems",
+      "title": "Soporte informático interno y sistemas empresariales",
+      "count": 9,
+      "applications": [
+        {
+          "id": "23.01",
+          "area_id": "23",
+          "title": "Recibir solicitudes internas de informática",
+          "detail": "TIAP recoge sistema afectado, síntomas, dispositivo y urgencia mediante un canal aprobado, abre un ticket y lo dirige al equipo técnico adecuado.",
+          "area": "Soporte informático interno y sistemas empresariales"
+        },
+        {
+          "id": "23.02",
+          "area_id": "23",
+          "title": "Responder preguntas informáticas básicas",
+          "detail": "TIAP consulta guías internas autorizadas y proporciona pasos aprobados para dudas sencillas, trasladando incidencias fuera de su alcance al equipo técnico.",
+          "area": "Soporte informático interno y sistemas empresariales"
+        },
+        {
+          "id": "23.03",
+          "area_id": "23",
+          "title": "Coordinar solicitudes de cuentas de software",
+          "detail": "TIAP registra peticiones de nuevas cuentas, identifica al responsable que debe aprobarlas y las envía a informática, sin saltarse controles de acceso.",
+          "area": "Soporte informático interno y sistemas empresariales"
+        },
+        {
+          "id": "23.04",
+          "area_id": "23",
+          "title": "Preparar tareas informáticas de altas y bajas",
+          "detail": "Tras confirmar RR. HH. una incorporación o salida, TIAP organiza listas de cuentas, equipos y permisos para los administradores y registra lo completado.",
+          "area": "Soporte informático interno y sistemas empresariales"
+        },
+        {
+          "id": "23.05",
+          "area_id": "23",
+          "title": "Resumir alertas de sistemas para el técnico",
+          "detail": "TIAP reúne notificaciones permitidas, agrupa incidencias relacionadas y prepara un resumen con fechas, sistemas afectados y enlaces de diagnóstico.",
+          "area": "Soporte informático interno y sistemas empresariales"
+        },
+        {
+          "id": "23.06",
+          "area_id": "23",
+          "title": "Seguir solicitudes de cambios aprobadas",
+          "detail": "TIAP registra cambios propuestos, autorizaciones, fechas y pruebas, y recuerda etapas pendientes al técnico sin ejecutar modificaciones por su cuenta.",
+          "area": "Soporte informático interno y sistemas empresariales"
+        },
+        {
+          "id": "23.07",
+          "area_id": "23",
+          "title": "Sincronizar información habitual entre sistemas",
+          "detail": "Cuando las integraciones lo permiten, TIAP copia o actualiza registros empresariales aprobados no sensibles, detecta duplicados y avisa de fallos.",
+          "area": "Soporte informático interno y sistemas empresariales"
+        },
+        {
+          "id": "23.08",
+          "area_id": "23",
+          "title": "Preparar informes de revisión de accesos",
+          "detail": "TIAP crea listas de usuarios y permisos registrados en directorios autorizados para revisión por responsables; las modificaciones siguen las autorizaciones de seguridad.",
+          "area": "Soporte informático interno y sistemas empresariales"
+        },
+        {
+          "id": "23.09",
+          "area_id": "23",
+          "title": "Avisar de copias de seguridad o tareas fallidas",
+          "detail": "Si un sistema de seguimiento aprobado notifica un fallo de copia o transferencia, TIAP registra la incidencia y avisa al responsable, sin dar por correctas tareas no verificadas.",
+          "area": "Soporte informático interno y sistemas empresariales"
+        }
+      ]
+    },
+    {
+      "id": "24",
+      "slug": "contracts-compliance-and-controlled-processes",
+      "title": "Contratos, cumplimiento y procesos controlados",
+      "count": 9,
+      "applications": [
+        {
+          "id": "24.01",
+          "area_id": "24",
+          "title": "Controlar caducidad y renovación de contratos",
+          "detail": "TIAP guarda fechas relevantes de acuerdos aprobados, vincula originales y recuerda los plazos al responsable comercial o jurídico.",
+          "area": "Contratos, cumplimiento y procesos controlados"
+        },
+        {
+          "id": "24.02",
+          "area_id": "24",
+          "title": "Verificar que existan las autorizaciones necesarias",
+          "detail": "Antes de un proceso de especial importancia, TIAP comprueba que la persona designada aprobó la acción y sus datos; si falta autorización, se detiene y la solicita.",
+          "area": "Contratos, cumplimiento y procesos controlados"
+        },
+        {
+          "id": "24.03",
+          "area_id": "24",
+          "title": "Comparar contratos nuevos con plantillas aprobadas",
+          "detail": "TIAP señala cambios en pagos, plazos, partes y obligaciones respecto a una plantilla. Una persona cualificada valora su importancia jurídica y aprueba el texto.",
+          "area": "Contratos, cumplimiento y procesos controlados"
+        },
+        {
+          "id": "24.04",
+          "area_id": "24",
+          "title": "Organizar solicitudes de privacidad y protección de datos",
+          "detail": "TIAP registra solicitudes administrativas autorizadas y las envía de forma segura al responsable de privacidad; la comprobación de derechos y las respuestas legales siguen bajo control humano.",
+          "area": "Contratos, cumplimiento y procesos controlados"
+        },
+        {
+          "id": "24.05",
+          "area_id": "24",
+          "title": "Mantener carpetas de pruebas de cumplimiento",
+          "detail": "TIAP verifica que documentos, autorizaciones y registros obligatorios estén completos y prepara los justificantes para auditorías internas o externas.",
+          "area": "Contratos, cumplimiento y procesos controlados"
+        },
+        {
+          "id": "24.06",
+          "area_id": "24",
+          "title": "Controlar confirmaciones internas periódicas",
+          "detail": "TIAP recuerda a empleados o proveedores que confirmen políticas o listas de control y registra sus respuestas reales, sin inventar aceptaciones.",
+          "area": "Contratos, cumplimiento y procesos controlados"
+        },
+        {
+          "id": "24.07",
+          "area_id": "24",
+          "title": "Gestionar consentimientos y preferencias de contacto",
+          "detail": "TIAP comprueba preferencias y listas de exclusión antes de campañas autorizadas y registra bajas en sistemas compatibles para detener comunicaciones.",
+          "area": "Contratos, cumplimiento y procesos controlados"
+        },
+        {
+          "id": "24.08",
+          "area_id": "24",
+          "title": "Detectar acciones de riesgo",
+          "detail": "TIAP puede detener peticiones con cambios de cuenta, destrucción de datos, compromisos inusuales o destinatarios desconocidos y solicitar comprobación humana.",
+          "area": "Contratos, cumplimiento y procesos controlados"
+        },
+        {
+          "id": "24.09",
+          "area_id": "24",
+          "title": "Preparar un registro de actividad trazable",
+          "detail": "TIAP registra orígenes, datos extraídos, decisiones, autorizaciones, acciones, resultados y errores según las reglas acordadas de acceso y conservación.",
+          "area": "Contratos, cumplimiento y procesos controlados"
+        }
+      ]
+    }
+  ],
+  "disclaimer": "Los ejemplos muestran posibilidades, no paquetes prefabricados ni capacidades garantizadas. Durante el estudio comprobamos viabilidad, permisos, seguridad y uso lícito de los datos antes de proponer un TIAP definido. El cliente personaliza la función elegida dentro del alcance evaluado y fija instrucciones, calidad, supervisión y autorizaciones. Las acciones externas requieren aprobación humana por defecto, salvo autorización expresa."
+}

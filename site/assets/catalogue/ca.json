@@ -1,0 +1,1926 @@
+{
+  "title": "TIAP — Catàleg complet d’aplicacions",
+  "status": "Localized editorial translation — website copy to proofread before publication",
+  "language": "ca",
+  "description": "Exemples de feines possibles per a treballadors digitals TIAP personalitzats. Cada TIAP proposat ha de superar l’estudi i l’avaluació de viabilitat. Un treballador té una funció coherent que pot incloure moltes tasques relacionades. Els permisos, les dades i les aprovacions es defineixen per a cada client.",
+  "brand": "TIAP",
+  "descriptor": "Trabajador IA Personalizado",
+  "application_count": 237,
+  "category_count": 24,
+  "family_count": 5,
+  "families": [
+    {
+      "id": "communications-growth",
+      "name": "Clients, vendes i màrqueting",
+      "area_ids": [
+        "01",
+        "02",
+        "03",
+        "04"
+      ],
+      "application_count": 45
+    },
+    {
+      "id": "office-commerce",
+      "name": "Oficina, finances i operacions comercials",
+      "area_ids": [
+        "05",
+        "06",
+        "07",
+        "08",
+        "09",
+        "10"
+      ],
+      "application_count": 59
+    },
+    {
+      "id": "people-operations",
+      "name": "Equips, operacions i direcció",
+      "area_ids": [
+        "11",
+        "12",
+        "13",
+        "14",
+        "15"
+      ],
+      "application_count": 50
+    },
+    {
+      "id": "industries",
+      "name": "Sectors i despatxos especialitzats",
+      "area_ids": [
+        "16",
+        "17",
+        "18",
+        "19",
+        "20",
+        "21",
+        "22"
+      ],
+      "application_count": 65
+    },
+    {
+      "id": "systems-controls",
+      "name": "Tecnologia, compliment i control",
+      "area_ids": [
+        "23",
+        "24"
+      ],
+      "application_count": 18
+    }
+  ],
+  "areas": [
+    {
+      "id": "01",
+      "slug": "email-and-professional-communications",
+      "title": "Correu electrònic i comunicacions professionals",
+      "count": 11,
+      "applications": [
+        {
+          "id": "01.01",
+          "area_id": "01",
+          "title": "Classificar els correus entrants",
+          "detail": "Quan arriben missatges a una bústia autoritzada, TIAP identifica l'emissor i el motiu, els classifica (clients, factures, reclamacions, cites) i els deriva a la carpeta o persona indicada segons les regles acordades.",
+          "area": "Correu electrònic i comunicacions professionals"
+        },
+        {
+          "id": "01.02",
+          "area_id": "01",
+          "title": "Preparar respostes amb dades de l'empresa",
+          "detail": "Quan un client pregunta per una comanda, un lliurament o un servei, TIAP consulta la informació permesa i redacta una resposta adequada. La presenta per revisar-la o l'envia si aquesta mena de resposta està expressament autoritzada.",
+          "area": "Correu electrònic i comunicacions professionals"
+        },
+        {
+          "id": "01.03",
+          "area_id": "01",
+          "title": "Respondre preguntes freqüents sobre productes i serveis",
+          "detail": "TIAP consulta els materials aprovats de l'empresa per respondre sobre productes, horaris i procediments. Les preguntes ambigües o no documentades passen a un empleat, en lloc de rebre una resposta inventada.",
+          "area": "Correu electrònic i comunicacions professionals"
+        },
+        {
+          "id": "01.04",
+          "area_id": "01",
+          "title": "Personalitzar comunicacions comercials de sortida",
+          "detail": "Amb una empresa destinatària i dades de contacte autoritzades, TIAP investiga informació rellevant, identifica necessitats possibles i prepara un missatge adaptat al destinatari, respectant les normes de contacte i màrqueting acordades.",
+          "area": "Correu electrònic i comunicacions professionals"
+        },
+        {
+          "id": "01.05",
+          "area_id": "01",
+          "title": "Fer seguiment dels correus sense resposta",
+          "detail": "TIAP registra quins missatges s'han enviat i els terminis. Si no arriba resposta al fil corresponent, prepara o envia un seguiment permès, respectant la freqüència i aturant-se si hi ha resposta o oposició.",
+          "area": "Correu electrònic i comunicacions professionals"
+        },
+        {
+          "id": "01.06",
+          "area_id": "01",
+          "title": "Avisar dels missatges urgents",
+          "detail": "Si un correu indica un lliurament fallit, un problema urgent o un termini pròxim, TIAP informa el responsable, mostra el missatge original i suggereix el següent pas. Els casos dubtosos es deriven a una persona.",
+          "area": "Correu electrònic i comunicacions professionals"
+        },
+        {
+          "id": "01.07",
+          "area_id": "01",
+          "title": "Processar els arxius adjunts del correu",
+          "detail": "TIAP reconeix comandes, formularis, factures o documents signats adjunts, n'extreu les dades autoritzades i els desa en ubicacions aprovades, vinculant-los al client o expedient correcte. Assenyala pàgines absents i dades incoherents.",
+          "area": "Correu electrònic i comunicacions professionals"
+        },
+        {
+          "id": "01.08",
+          "area_id": "01",
+          "title": "Comunicar-se en diversos idiomes",
+          "detail": "Davant una consulta en francès, alemany o un altre idioma compatible, TIAP l'interpreta, comprova les dades autoritzades de l'empresa i prepara una resposta natural en aquella llengua, amb traducció interna per a l'empleat si cal.",
+          "area": "Correu electrònic i comunicacions professionals"
+        },
+        {
+          "id": "01.09",
+          "area_id": "01",
+          "title": "Coordinar una bústia compartida",
+          "detail": "En una bústia de vendes o suport, TIAP identifica qui gestiona cada conversa, evita duplicats quan és possible, actualitza l'estat i organitza els missatges pendents per a l'equip.",
+          "area": "Correu electrònic i comunicacions professionals"
+        },
+        {
+          "id": "01.10",
+          "area_id": "01",
+          "title": "Resumir cada matí el correu rebut",
+          "detail": "A l'hora acordada, TIAP revisa els missatges autoritzats i lliura un resum d'urgències, respostes pendents, documents rebuts i decisions necessàries, amb enllaços als correus originals.",
+          "area": "Correu electrònic i comunicacions professionals"
+        },
+        {
+          "id": "01.11",
+          "area_id": "01",
+          "title": "Convertir correus en tasques concretes",
+          "detail": "Si un missatge conté diverses sol·licituds, TIAP les separa, crea tasques al sistema autoritzat, assigna responsables i terminis i conserva l'enllaç amb el correu d'origen.",
+          "area": "Correu electrònic i comunicacions professionals"
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "slug": "customer-service-and-multichannel-assistance",
+      "title": "Atenció al client i assistència multicanal",
+      "count": 12,
+      "applications": [
+        {
+          "id": "02.01",
+          "area_id": "02",
+          "title": "Respondre preguntes del xat del web",
+          "detail": "TIAP consulta la informació empresarial aprovada per respondre preguntes habituals dels visitants, recull les dades necessàries per a consultes complexes i trasllada als empleats els casos fora del seu abast.",
+          "area": "Atenció al client i assistència multicanal"
+        },
+        {
+          "id": "02.02",
+          "area_id": "02",
+          "title": "Atendre consultes per WhatsApp Business",
+          "detail": "Amb una integració WhatsApp Business compatible i autoritzada, TIAP rep preguntes habituals, facilita dades verificades, recull sol·licituds i prepara o envia respostes permeses. Respecta les normes del canal i deriva els casos necessaris a una persona.",
+          "area": "Atenció al client i assistència multicanal"
+        },
+        {
+          "id": "02.03",
+          "area_id": "02",
+          "title": "Atendre trucades amb un sistema de veu",
+          "detail": "Amb telefonia integrada, TIAP pot contestar trucades seleccionades, recollir dades, informar d'horaris, enregistrar missatges o organitzar devolucions de trucada. La persona sap que parla amb un sistema automatitzat i els casos delicats passen a un empleat.",
+          "area": "Atenció al client i assistència multicanal"
+        },
+        {
+          "id": "02.04",
+          "area_id": "02",
+          "title": "Oferir atenció fora d'horari d'oficina",
+          "detail": "A la nit o els caps de setmana, TIAP pot confirmar la recepció, respondre preguntes factuals autoritzades i registrar allò que ha de resoldre l'equip. Depèn dels canals connectats i no garanteix resoldre-ho tot immediatament.",
+          "area": "Atenció al client i assistència multicanal"
+        },
+        {
+          "id": "02.05",
+          "area_id": "02",
+          "title": "Consultar l'estat de comandes o incidències",
+          "detail": "Quan un client pregunta per la seva comanda, TIAP localitza el registre autoritzat i comunica l'últim estat real. Només dona dates estimades si el sistema connectat les proporciona.",
+          "area": "Atenció al client i assistència multicanal"
+        },
+        {
+          "id": "02.06",
+          "area_id": "02",
+          "title": "Registrar correctament les reclamacions",
+          "detail": "TIAP recull dades del client, producte, factura, dates, descripció i adjunts, crea l'expedient i l'assigna a la persona indicada. No inventa compensacions, responsabilitats ni solucions garantides.",
+          "area": "Atenció al client i assistència multicanal"
+        },
+        {
+          "id": "02.07",
+          "area_id": "02",
+          "title": "Classificar incidències de suport",
+          "detail": "TIAP classifica sol·licituds segons tipus, contracte i urgència, prepara l'historial i els possibles primers passos i estableix la via d'escalat. Les decisions tècniques o contractuals queden en mans autoritzades.",
+          "area": "Atenció al client i assistència multicanal"
+        },
+        {
+          "id": "02.08",
+          "area_id": "02",
+          "title": "Organitzar una devolució de trucada",
+          "detail": "Si un client necessita parlar amb algú, TIAP demana nom, telèfon, motiu i horari preferit, comprova les regles d'agenda i registra la trucada pendent. Només confirma cites realment desades.",
+          "area": "Atenció al client i assistència multicanal"
+        },
+        {
+          "id": "02.09",
+          "area_id": "02",
+          "title": "Demanar opinions després de completar un servei",
+          "detail": "Quan es confirma que una comanda o servei ha finalitzat, TIAP envia una enquesta autoritzada, registra la resposta i crea una tasca de seguiment si la valoració és negativa.",
+          "area": "Atenció al client i assistència multicanal"
+        },
+        {
+          "id": "02.10",
+          "area_id": "02",
+          "title": "Ajudar amb devolucions i garanties",
+          "detail": "TIAP comprova la venda i les condicions publicades, recull motius i proves i prepara un expedient de devolució per revisar-lo, sense concedir excepcions fora dels permisos.",
+          "area": "Atenció al client i assistència multicanal"
+        },
+        {
+          "id": "02.11",
+          "area_id": "02",
+          "title": "Recuperar converses de clients interrompudes",
+          "detail": "Quan una consulta queda oberta, TIAP detecta quina informació falta, envia una petició d'aclariment en el moment acordat i actualitza el cas quan rep resposta. S'atura quan es resol o es deriva.",
+          "area": "Atenció al client i assistència multicanal"
+        },
+        {
+          "id": "02.12",
+          "area_id": "02",
+          "title": "Convertir trucades i xats en registres útils",
+          "detail": "Quan es compleixen els requisits d'enregistrament, transcripció i consentiment, TIAP resumeix la conversa, les sol·licituds, els compromisos i les tasques pendents i vincula el resum a l'expedient correcte.",
+          "area": "Atenció al client i assistència multicanal"
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "slug": "prospecting-sales-and-crm",
+      "title": "Prospecció, vendes i CRM",
+      "count": 12,
+      "applications": [
+        {
+          "id": "03.01",
+          "area_id": "03",
+          "title": "Identificar clients potencials en un mercat",
+          "detail": "El responsable defineix sector, zona i perfil ideal. TIAP investiga empreses amb fonts permeses i prepara una llista de candidats amb motius verificables de la seva adequació.",
+          "area": "Prospecció, vendes i CRM"
+        },
+        {
+          "id": "03.02",
+          "area_id": "03",
+          "title": "Qualificar oportunitats comercials rebudes",
+          "detail": "Quan arriba un formulari, TIAP comprova si el contacte compleix els criteris de zona, pressupost o servei, demana dades mancants i assigna una prioritat sense inventar informació.",
+          "area": "Prospecció, vendes i CRM"
+        },
+        {
+          "id": "03.03",
+          "area_id": "03",
+          "title": "Investigar una empresa abans de contactar-hi",
+          "detail": "TIAP consulta el web, la informació pública i els registres permesos de l'empresa candidata per entendre'n l'activitat i les possibles necessitats, i prepara una fitxa breu amb dades i preguntes pendents.",
+          "area": "Prospecció, vendes i CRM"
+        },
+        {
+          "id": "03.04",
+          "area_id": "03",
+          "title": "Identificar contactes professionals adequats",
+          "detail": "TIAP cerca departaments o responsables rellevants en fonts legals i autoritzades, diferencia dades confirmades de suposicions i indica la font, sense inventar noms ni informació privada.",
+          "area": "Prospecció, vendes i CRM"
+        },
+        {
+          "id": "03.05",
+          "area_id": "03",
+          "title": "Preparar un primer missatge adaptat a cada empresa",
+          "detail": "TIAP combina la recerca del possible client amb els productes i avantatges reals de l'empresa per redactar un missatge comercial personalitzat i verificable que un responsable pot aprovar abans de l'enviament.",
+          "area": "Prospecció, vendes i CRM"
+        },
+        {
+          "id": "03.06",
+          "area_id": "03",
+          "title": "Gestionar seqüències de seguiment comercial",
+          "detail": "Després d'una comunicació autoritzada, TIAP registra a qui s'ha contactat, quan, per què i si ha respost. Segueix només la seqüència aprovada i s'atura davant resposta, rebuig, baixa o incidència.",
+          "area": "Prospecció, vendes i CRM"
+        },
+        {
+          "id": "03.07",
+          "area_id": "03",
+          "title": "Actualitzar automàticament el CRM",
+          "detail": "Després de trucades, correus o reunions autoritzades, TIAP registra notes, dates, productes, passos següents i responsables al CRM connectat, detectant duplicats i demanant confirmació si hi ha dubtes d'identitat.",
+          "area": "Prospecció, vendes i CRM"
+        },
+        {
+          "id": "03.08",
+          "area_id": "03",
+          "title": "Preparar pressupostos per a clients",
+          "detail": "TIAP rep la sol·licitud, consulta el catàleg, les normes de preus i les condicions comercials autoritzades i prepara un pressupost. Descomptes o condicions excepcionals passen al responsable per aprovar-los.",
+          "area": "Prospecció, vendes i CRM"
+        },
+        {
+          "id": "03.09",
+          "area_id": "03",
+          "title": "Fer seguiment de pressupostos pendents",
+          "detail": "TIAP controla l'estat i l'antiguitat de les ofertes, prepara recordatoris permesos, registra objeccions i avisa el venedor quan el client demana canvis o negociacions.",
+          "area": "Prospecció, vendes i CRM"
+        },
+        {
+          "id": "03.10",
+          "area_id": "03",
+          "title": "Reactivar clients inactius",
+          "detail": "Respectant permisos i normes de contacte, TIAP detecta clients que fa temps que no compren, consulta les seves preferències i prepara missatges específics per recuperar el contacte.",
+          "area": "Prospecció, vendes i CRM"
+        },
+        {
+          "id": "03.11",
+          "area_id": "03",
+          "title": "Detectar oportunitats de venda creuada",
+          "detail": "TIAP revisa l'historial de compra permès i el catàleg actual per suggerir productes o serveis complementaris dels que ja utilitza el client, sense promeses no verificades.",
+          "area": "Prospecció, vendes i CRM"
+        },
+        {
+          "id": "03.12",
+          "area_id": "03",
+          "title": "Preparar un venedor abans d'una reunió",
+          "detail": "TIAP reuneix notes del CRM, correus recents, comandes i dades públiques de l'empresa en un resum d'oportunitats, objeccions i decisions pendents, evitant la cerca manual.",
+          "area": "Prospecció, vendes i CRM"
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "slug": "marketing-content-and-brand-communications",
+      "title": "Màrqueting, continguts i comunicació de marca",
+      "count": 10,
+      "applications": [
+        {
+          "id": "04.01",
+          "area_id": "04",
+          "title": "Planificar un calendari de xarxes socials",
+          "detail": "TIAP organitza objectius, dates, productes i temes aprovats en un calendari setmanal o mensual. El responsable pot aprovar-lo abans de preparar les publicacions.",
+          "area": "Màrqueting, continguts i comunicació de marca"
+        },
+        {
+          "id": "04.02",
+          "area_id": "04",
+          "title": "Redactar publicacions amb l'estil de la marca",
+          "detail": "TIAP utilitza dades de productes, imatges, temes de temporada i to de marca per preparar publicacions adaptades a cada xarxa. Les afirmacions i els textos sensibles es revisen abans de publicar.",
+          "area": "Màrqueting, continguts i comunicació de marca"
+        },
+        {
+          "id": "04.03",
+          "area_id": "04",
+          "title": "Programar publicacions aprovades",
+          "detail": "Mitjançant una integració compatible, TIAP programa o publica continguts ja aprovats, registra els resultats i avisa dels errors, dins dels límits de cada plataforma.",
+          "area": "Màrqueting, continguts i comunicació de marca"
+        },
+        {
+          "id": "04.04",
+          "area_id": "04",
+          "title": "Preparar un butlletí per a clients",
+          "detail": "TIAP segmenta una llista autoritzada, redacta assumptes i continguts, comprova els enllaços i presenta el butlletí per aprovar-lo. L'enviament respecta consentiments i baixes.",
+          "area": "Màrqueting, continguts i comunicació de marca"
+        },
+        {
+          "id": "04.05",
+          "area_id": "04",
+          "title": "Crear esborranys per al web i el blog",
+          "detail": "A partir d'un tema aprovat i dades reals, TIAP prepara pàgines, articles i preguntes freqüents perquè es revisin la precisió, els aspectes legals i el to abans de publicar-los.",
+          "area": "Màrqueting, continguts i comunicació de marca"
+        },
+        {
+          "id": "04.06",
+          "area_id": "04",
+          "title": "Supervisar opinions publicades de clients",
+          "detail": "TIAP revisa comentaris i ressenyes de fonts permeses, identifica temes repetits i prepara respostes. Les reclamacions delicades o que afecten la reputació passen a una persona.",
+          "area": "Màrqueting, continguts i comunicació de marca"
+        },
+        {
+          "id": "04.07",
+          "area_id": "04",
+          "title": "Comparar la comunicació de la competència",
+          "detail": "Periòdicament, TIAP examina webs i anuncis públics de competidors, detecta canvis i prepara comparacions amb fonts, distingint fets de suposicions.",
+          "area": "Màrqueting, continguts i comunicació de marca"
+        },
+        {
+          "id": "04.08",
+          "area_id": "04",
+          "title": "Analitzar resultats de campanyes",
+          "detail": "TIAP consulta eines compatibles de publicitat, correu o analítica i compara visites, consultes i contactes amb els objectius. No atribueix vendes sense dades que ho demostrin.",
+          "area": "Màrqueting, continguts i comunicació de marca"
+        },
+        {
+          "id": "04.09",
+          "area_id": "04",
+          "title": "Preparar la llista de materials d'una campanya",
+          "detail": "Per a un llançament o esdeveniment, TIAP enumera pàgines, gràfics, aprovacions, missatges i dates necessàries i controla què està fet i què falta.",
+          "area": "Màrqueting, continguts i comunicació de marca"
+        },
+        {
+          "id": "04.10",
+          "area_id": "04",
+          "title": "Adaptar campanyes a altres mercats",
+          "detail": "TIAP adapta materials aprovats a idiomes, públics o regions diferents, conservant els fets clau i assenyalant aspectes legals o culturals que cal revisar.",
+          "area": "Màrqueting, continguts i comunicació de marca"
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "slug": "general-administration-and-document-handling",
+      "title": "Administració general i gestió documental",
+      "count": 10,
+      "applications": [
+        {
+          "id": "05.01",
+          "area_id": "05",
+          "title": "Traspassar informació entre programes",
+          "detail": "TIAP llegeix dades d'una aplicació autoritzada, comprova els camps necessaris i possibles duplicats i les introdueix en un altre sistema, registrant errors o entrades rebutjades.",
+          "area": "Administració general i gestió documental"
+        },
+        {
+          "id": "05.02",
+          "area_id": "05",
+          "title": "Organitzar arxius rebuts de l'empresa",
+          "detail": "TIAP reconeix els tipus de documents, n'extreu dades permeses, els posa noms coherents i els desa a les carpetes aprovades. Els arxius desconeguts passen a revisió.",
+          "area": "Administració general i gestió documental"
+        },
+        {
+          "id": "05.03",
+          "area_id": "05",
+          "title": "Extreure dades de documents escanejats",
+          "detail": "TIAP llegeix factures, formularis o cartes escanejades, identifica els camps necessaris i en verifica la llegibilitat. Les dades dubtoses s'envien a correcció manual.",
+          "area": "Administració general i gestió documental"
+        },
+        {
+          "id": "05.04",
+          "area_id": "05",
+          "title": "Emplenar formularis repetitius",
+          "detail": "TIAP obté informació de bases de dades autoritzades, completa esborranys de formularis i assenyala què falta. La presentació definitiva segueix les autoritzacions establertes.",
+          "area": "Administració general i gestió documental"
+        },
+        {
+          "id": "05.05",
+          "area_id": "05",
+          "title": "Controlar venciments de documents",
+          "detail": "TIAP registra dates de renovació d'assegurances, permisos, certificats i documents de clients, i avisa amb antelació els responsables.",
+          "area": "Administració general i gestió documental"
+        },
+        {
+          "id": "05.06",
+          "area_id": "05",
+          "title": "Comparar dades entre documents",
+          "detail": "TIAP verifica noms, NIF, referències de comanda, imports i adreces entre documents i assenyala les diferències amb les fonts, sense fer canvis no autoritzats.",
+          "area": "Administració general i gestió documental"
+        },
+        {
+          "id": "05.07",
+          "area_id": "05",
+          "title": "Preparar cartes i certificats habituals",
+          "detail": "Amb plantilles aprovades, TIAP redacta acusaments de recepció, avisos i confirmacions amb dades correctes. Els documents que requereixen signatura formal passen a l'empleat responsable.",
+          "area": "Administració general i gestió documental"
+        },
+        {
+          "id": "05.08",
+          "area_id": "05",
+          "title": "Enviar documents a revisió i signatura",
+          "detail": "TIAP identifica el circuit d'aprovació d'un document, l'envia a cada participant autoritzat i registra les aprovacions o els rebutjos.",
+          "area": "Administració general i gestió documental"
+        },
+        {
+          "id": "05.09",
+          "area_id": "05",
+          "title": "Trobar documents de l'empresa",
+          "detail": "Davant una petició de contracte, factura o informe, TIAP cerca als arxius connectats amb els permisos del sol·licitant i retorna el document correcte o indica els dubtes.",
+          "area": "Administració general i gestió documental"
+        },
+        {
+          "id": "05.10",
+          "area_id": "05",
+          "title": "Mantenir un registre d'expedients administratius",
+          "detail": "TIAP obre un expedient per a cada sol·licitud, hi adjunta documents, actualitza estats, controla responsables i terminis i el tanca només quan es compleixen les condicions acordades.",
+          "area": "Administració general i gestió documental"
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "slug": "invoicing-expenses-cash-flow-and-accounting-support",
+      "title": "Facturació, despeses, tresoreria i suport comptable",
+      "count": 11,
+      "applications": [
+        {
+          "id": "06.01",
+          "area_id": "06",
+          "title": "Preparar factures de feines acabades",
+          "detail": "Quan es completa un servei o comanda, TIAP comprova client, preus, impostos i documentació i prepara l'esborrany de factura al programa compatible. L'emissió exigeix els controls corresponents.",
+          "area": "Facturació, despeses, tresoreria i suport comptable"
+        },
+        {
+          "id": "06.02",
+          "area_id": "06",
+          "title": "Processar factures rebudes de proveïdors",
+          "detail": "TIAP extreu proveïdor, número, data, base, impostos i import total, desa l'original i assenyala documents il·legibles, duplicats o discrepàncies abans de comptabilitzar o pagar.",
+          "area": "Facturació, despeses, tresoreria i suport comptable"
+        },
+        {
+          "id": "06.03",
+          "area_id": "06",
+          "title": "Preparar assentaments comptables per revisar",
+          "detail": "TIAP suggereix comptes o categories segons les normes de l'empresa, amb els justificants. Un comptable autoritzat valida els assentaments que requereixen criteri professional.",
+          "area": "Facturació, despeses, tresoreria i suport comptable"
+        },
+        {
+          "id": "06.04",
+          "area_id": "06",
+          "title": "Controlar factures pendents de cobrament",
+          "detail": "TIAP consulta la comptabilitat autoritzada, diferencia deutes realment vençuts d'imports discutits o pagats i prepara una llista prioritzada de cobraments pendents.",
+          "area": "Facturació, despeses, tresoreria i suport comptable"
+        },
+        {
+          "id": "06.05",
+          "area_id": "06",
+          "title": "Enviar recordatoris de pagament autoritzats",
+          "detail": "Per a factures realment pendents, TIAP prepara missatges educats segons condicions i historial, els envia quan està autoritzat i deriva les disputes a una persona.",
+          "area": "Facturació, despeses, tresoreria i suport comptable"
+        },
+        {
+          "id": "06.06",
+          "area_id": "06",
+          "title": "Ajudar en la conciliació bancària",
+          "detail": "TIAP compara moviments bancaris amb assentaments comptables, proposa coincidències i assenyala imports parcials, duplicats o sense explicació. La conciliació final segueix els controls assignats.",
+          "area": "Facturació, despeses, tresoreria i suport comptable"
+        },
+        {
+          "id": "06.07",
+          "area_id": "06",
+          "title": "Revisar despeses d'empleats",
+          "detail": "TIAP comprova tiquets, informes de despeses, camps obligatoris, càlculs i límits, i prepara una llista d'excepcions. El reemborsament l'aprova una persona autoritzada.",
+          "area": "Facturació, despeses, tresoreria i suport comptable"
+        },
+        {
+          "id": "06.08",
+          "area_id": "06",
+          "title": "Preparar informes de tresoreria",
+          "detail": "TIAP reuneix saldos autoritzats, cobraments previstos i pagaments programats i presenta una visió datada de la liquiditat, diferenciant dades reals de previsions.",
+          "area": "Facturació, despeses, tresoreria i suport comptable"
+        },
+        {
+          "id": "06.09",
+          "area_id": "06",
+          "title": "Seguir pressupostos i despeses per departament",
+          "detail": "TIAP compara les despeses amb el pressupost aprovat, destaca partides anòmales i mostra les operacions justificatives per facilitar la revisió.",
+          "area": "Facturació, despeses, tresoreria i suport comptable"
+        },
+        {
+          "id": "06.10",
+          "area_id": "06",
+          "title": "Detectar possibles factures o pagaments duplicats",
+          "detail": "TIAP compara proveïdors, números, imports, dates i documents per assenyalar duplicats. No elimina assentaments ni reverteix transferències pel seu compte.",
+          "area": "Facturació, despeses, tresoreria i suport comptable"
+        },
+        {
+          "id": "06.11",
+          "area_id": "06",
+          "title": "Preparar expedients per a períodes fiscals",
+          "detail": "TIAP ordena factures i justificants per període, identifica documents mancants i prepara la carpeta per al comptable o la gestoria. No dona assessorament fiscal ni presenta declaracions autònomament.",
+          "area": "Facturació, despeses, tresoreria i suport comptable"
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "slug": "purchasing-and-supplier-management",
+      "title": "Compres i gestió de proveïdors",
+      "count": 9,
+      "applications": [
+        {
+          "id": "07.01",
+          "area_id": "07",
+          "title": "Investigar proveïdors alternatius",
+          "detail": "TIAP cerca proveïdors en fonts aprovades o públiques, compara opcions i recull especificacions, contactes i limitacions perquè el comprador triï.",
+          "area": "Compres i gestió de proveïdors"
+        },
+        {
+          "id": "07.02",
+          "area_id": "07",
+          "title": "Sol·licitar pressupostos a proveïdors",
+          "detail": "TIAP prepara sol·licituds homogènies amb quantitats, qualitat, lloc i data de lliurament, les envia a proveïdors autoritzats i organitza les respostes a l'expedient corresponent.",
+          "area": "Compres i gestió de proveïdors"
+        },
+        {
+          "id": "07.03",
+          "area_id": "07",
+          "title": "Comparar ofertes objectivament",
+          "detail": "TIAP prepara una taula de preus, transport, comandes mínimes, terminis, pagaments i exclusions, assenyalant dades poc clares i diferències importants.",
+          "area": "Compres i gestió de proveïdors"
+        },
+        {
+          "id": "07.04",
+          "area_id": "07",
+          "title": "Preparar ordres de compra",
+          "detail": "Després de la selecció aprovada del proveïdor, TIAP redacta l'ordre amb codis, quantitats, condicions i referències, demanant aprovació si se superen els límits establerts.",
+          "area": "Compres i gestió de proveïdors"
+        },
+        {
+          "id": "07.05",
+          "area_id": "07",
+          "title": "Controlar les confirmacions dels proveïdors",
+          "detail": "TIAP comprova quantitats, dates i condicions confirmades després de la comanda; si falta confirmació o hi ha canvis, crea una tasca per a compres.",
+          "area": "Compres i gestió de proveïdors"
+        },
+        {
+          "id": "07.06",
+          "area_id": "07",
+          "title": "Seguir lliuraments i retards",
+          "detail": "TIAP rep avisos d'enviament compatibles, els compara amb les dates previstes i alerta l'equip quan un retard pot afectar la feina.",
+          "area": "Compres i gestió de proveïdors"
+        },
+        {
+          "id": "07.07",
+          "area_id": "07",
+          "title": "Avaluar el rendiment de proveïdors",
+          "detail": "A partir de lliuraments i incidències registrades, TIAP prepara informes de puntualitat, canvis de preu i problemes recurrents, útils per a compres i negociacions.",
+          "area": "Compres i gestió de proveïdors"
+        },
+        {
+          "id": "07.08",
+          "area_id": "07",
+          "title": "Vigilar renovacions de contractes i tarifes",
+          "detail": "TIAP controla els venciments i les revisions d'acords amb proveïdors, avisa els responsables i pot comparar les condicions noves amb les anteriors.",
+          "area": "Compres i gestió de proveïdors"
+        },
+        {
+          "id": "07.09",
+          "area_id": "07",
+          "title": "Coordinar discrepàncies i devolucions a proveïdors",
+          "detail": "Quan la mercaderia no coincideix amb la comanda, TIAP reuneix comanda, albarà, fotos i diferències, prepara la reclamació i en segueix la resolució.",
+          "area": "Compres i gestió de proveïdors"
+        }
+      ]
+    },
+    {
+      "id": "08",
+      "slug": "orders-customer-fulfilment-and-commercial-operations",
+      "title": "Comandes, lliuraments i operacions comercials",
+      "count": 10,
+      "applications": [
+        {
+          "id": "08.01",
+          "area_id": "08",
+          "title": "Convertir comandes per correu en registres estructurats",
+          "detail": "TIAP extreu d'un correu lliure productes, quantitats, instruccions i referències, els comprova amb el catàleg aprovat i prepara la comanda, assenyalant dades incompletes.",
+          "area": "Comandes, lliuraments i operacions comercials"
+        },
+        {
+          "id": "08.02",
+          "area_id": "08",
+          "title": "Comprovar preus i condicions de cada client",
+          "detail": "Abans d'acceptar una comanda, TIAP revisa tarifes acordades, descomptes, mínims, ofertes vigents i regles de crèdit, derivant les excepcions als responsables.",
+          "area": "Comandes, lliuraments i operacions comercials"
+        },
+        {
+          "id": "08.03",
+          "area_id": "08",
+          "title": "Confirmar comandes amb precisió",
+          "detail": "Un cop validada i autoritzada la comanda, TIAP envia la confirmació amb productes, quantitats i condicions conegudes, sense prometre existències o dates no verificades.",
+          "area": "Comandes, lliuraments i operacions comercials"
+        },
+        {
+          "id": "08.04",
+          "area_id": "08",
+          "title": "Gestionar canvis en comandes de clients",
+          "detail": "Si canvien quantitats o dates, TIAP localitza la comanda, comprova si encara es pot modificar, prepara el canvi i demana les aprovacions necessàries abans d'informar el client.",
+          "area": "Comandes, lliuraments i operacions comercials"
+        },
+        {
+          "id": "08.05",
+          "area_id": "08",
+          "title": "Detectar dades mancants abans de l'enviament",
+          "detail": "TIAP revisa adreces, instruccions de transport, contactes, dades fiscals i requisits especials, i demana aclariments per evitar bloquejos en l'expedició.",
+          "area": "Comandes, lliuraments i operacions comercials"
+        },
+        {
+          "id": "08.06",
+          "area_id": "08",
+          "title": "Preparar comandes recurrents",
+          "detail": "Segons les comandes habituals documentades i les normes del negoci, TIAP proposa una nova comanda perquè el client la confirmi, sense fer càrrecs automàtics no sol·licitats.",
+          "area": "Comandes, lliuraments i operacions comercials"
+        },
+        {
+          "id": "08.07",
+          "area_id": "08",
+          "title": "Coordinar facturació i preparació de comandes",
+          "detail": "Quan una comanda arriba a la fase autoritzada, TIAP connecta la confirmació de lliurament amb la facturació i verifica les referències i quantitats corresponents.",
+          "area": "Comandes, lliuraments i operacions comercials"
+        },
+        {
+          "id": "08.08",
+          "area_id": "08",
+          "title": "Mantenir informats els clients durant incidències",
+          "detail": "Si es confirma una falta d'estoc o un retard, TIAP prepara una actualització factual, l'envia si està autoritzat i obre un seguiment fins que es resolgui.",
+          "area": "Comandes, lliuraments i operacions comercials"
+        },
+        {
+          "id": "08.09",
+          "area_id": "08",
+          "title": "Seguir sol·licituds de devolució o abonament",
+          "detail": "TIAP relaciona la venda original, els motius, els documents i els passos proposats. Els abonaments, reemborsaments i ajustos econòmics requereixen aprovació humana.",
+          "area": "Comandes, lliuraments i operacions comercials"
+        },
+        {
+          "id": "08.10",
+          "area_id": "08",
+          "title": "Mantenir actualitzat el catàleg comercial",
+          "detail": "Quan canvia una tarifa, especificació o descripció aprovada, TIAP ajuda a actualitzar els registres i materials connectats, amb revisió per evitar modificacions no autoritzades.",
+          "area": "Comandes, lliuraments i operacions comercials"
+        }
+      ]
+    },
+    {
+      "id": "09",
+      "slug": "inventory-warehouse-deliveries-and-logistics",
+      "title": "Inventari, magatzem, lliuraments i logística",
+      "count": 10,
+      "applications": [
+        {
+          "id": "09.01",
+          "area_id": "09",
+          "title": "Avisar quan l'estoc baixa del mínim",
+          "detail": "TIAP consulta inventari autoritzat als intervals acordats, compara les existències amb els mínims i prepara avisos de reposició amb els productes i quantitats registrades.",
+          "area": "Inventari, magatzem, lliuraments i logística"
+        },
+        {
+          "id": "09.02",
+          "area_id": "09",
+          "title": "Respondre consultes internes sobre existències",
+          "detail": "TIAP comprova l'inventari connectat i comunica quantitats i data d'actualització, diferenciant estoc físic, reservat o no disponible quan el sistema ho permet.",
+          "area": "Inventari, magatzem, lliuraments i logística"
+        },
+        {
+          "id": "09.03",
+          "area_id": "09",
+          "title": "Preparar llistes de preparació i embalatge",
+          "detail": "Per a comandes aprovades, TIAP prepara llistes de magatzem amb productes, quantitats, ubicacions i notes. El personal confirma allò que realment s'ha recollit.",
+          "area": "Inventari, magatzem, lliuraments i logística"
+        },
+        {
+          "id": "09.04",
+          "area_id": "09",
+          "title": "Preparar documentació de transport",
+          "detail": "TIAP reuneix dades de comandes i enviaments per preparar albarans, llistes de contingut o etiquetes per revisar. Documents duaners i específics requereixen integracions i permisos adequats.",
+          "area": "Inventari, magatzem, lliuraments i logística"
+        },
+        {
+          "id": "09.05",
+          "area_id": "09",
+          "title": "Seguir les etapes dels enviaments",
+          "detail": "TIAP consulta transportistes o avisos autoritzats, actualitza estats i alerta vendes si hi ha retards o lliuraments fallits.",
+          "area": "Inventari, magatzem, lliuraments i logística"
+        },
+        {
+          "id": "09.06",
+          "area_id": "09",
+          "title": "Investigar diferències d'inventari",
+          "detail": "TIAP compara existències previstes i comptades, moviments i comandes recents, i elabora un informe. No canvia saldos sense aprovació.",
+          "area": "Inventari, magatzem, lliuraments i logística"
+        },
+        {
+          "id": "09.07",
+          "area_id": "09",
+          "title": "Preparar dades per planificar rutes",
+          "detail": "Amb un sistema compatible, TIAP reuneix adreces, franges horàries i restriccions de càrrega, i proposa rutes perquè les validi el responsable de distribució.",
+          "area": "Inventari, magatzem, lliuraments i logística"
+        },
+        {
+          "id": "09.08",
+          "area_id": "09",
+          "title": "Comparar terminis de proveïdors amb la demanda",
+          "detail": "TIAP relaciona els terminis reals de subministrament amb les comandes programades i l'estoc, detectant possibles mancances amb antelació.",
+          "area": "Inventari, magatzem, lliuraments i logística"
+        },
+        {
+          "id": "09.09",
+          "area_id": "09",
+          "title": "Preparar informes d'activitat del magatzem",
+          "detail": "Al final del dia, TIAP resumeix comandes preparades, tasques pendents, avisos d'estoc, devolucions i incidències a partir dels registres reals.",
+          "area": "Inventari, magatzem, lliuraments i logística"
+        },
+        {
+          "id": "09.10",
+          "area_id": "09",
+          "title": "Mantenir referències d'embalatge i paletització",
+          "detail": "TIAP consulta formats aprovats, unitats per caixa i caixes per palet per preparar documentació coherent i detectar errors abans de l'enviament.",
+          "area": "Inventari, magatzem, lliuraments i logística"
+        }
+      ]
+    },
+    {
+      "id": "10",
+      "slug": "appointments-calendars-meetings-and-reservations",
+      "title": "Cites, calendaris, reunions i reserves",
+      "count": 9,
+      "applications": [
+        {
+          "id": "10.01",
+          "area_id": "10",
+          "title": "Oferir horaris de cita disponibles",
+          "detail": "TIAP consulta calendaris i regles de reserva autoritzats, proposa franges realment lliures i confirma només quan la cita queda registrada.",
+          "area": "Cites, calendaris, reunions i reserves"
+        },
+        {
+          "id": "10.02",
+          "area_id": "10",
+          "title": "Enviar confirmacions i recordatoris",
+          "detail": "Després de registrar una cita, TIAP envia la confirmació aprovada amb data, hora i lloc o enllaç, i recorda la cita segons les regles de l'empresa.",
+          "area": "Cites, calendaris, reunions i reserves"
+        },
+        {
+          "id": "10.03",
+          "area_id": "10",
+          "title": "Canviar o cancel·lar cites",
+          "detail": "TIAP comprova reserves i polítiques aplicables, proposa alternatives i actualitza el calendari després de rebre la confirmació necessària.",
+          "area": "Cites, calendaris, reunions i reserves"
+        },
+        {
+          "id": "10.04",
+          "area_id": "10",
+          "title": "Preparar informació abans de reunions",
+          "detail": "TIAP reuneix correus permesos, notes del CRM, ofertes obertes i qüestions pendents en una agenda breu per a l'empleat que hi assistirà.",
+          "area": "Cites, calendaris, reunions i reserves"
+        },
+        {
+          "id": "10.05",
+          "area_id": "10",
+          "title": "Convertir notes de reunió en tasques",
+          "detail": "A partir de notes o enregistraments autoritzats, TIAP prepara un resum, proposa tasques, responsables i terminis i demana confirmació abans de registrar compromisos.",
+          "area": "Cites, calendaris, reunions i reserves"
+        },
+        {
+          "id": "10.06",
+          "area_id": "10",
+          "title": "Fer seguiment dels acords de reunions",
+          "detail": "TIAP comprova les tasques assignades, recorda venciments i envia al responsable un resum de la feina feta i pendent.",
+          "area": "Cites, calendaris, reunions i reserves"
+        },
+        {
+          "id": "10.07",
+          "area_id": "10",
+          "title": "Coordinar recursos compartits",
+          "detail": "TIAP gestiona sol·licituds de sales, vehicles o equips amb calendaris compatibles, comprovant disponibilitat i normes per evitar conflictes.",
+          "area": "Cites, calendaris, reunions i reserves"
+        },
+        {
+          "id": "10.08",
+          "area_id": "10",
+          "title": "Gestionar reserves de serveis",
+          "detail": "Per a un taller, saló o consultoria, TIAP recull servei, durada, lloc i data preferida i registra la reserva amb l'eina autoritzada.",
+          "area": "Cites, calendaris, reunions i reserves"
+        },
+        {
+          "id": "10.09",
+          "area_id": "10",
+          "title": "Gestionar absències i llistes d'espera",
+          "detail": "Si una cita no s'atén o es cancel·la, TIAP prepara una nova opció i ofereix el forat disponible a persones en llista d'espera segons les normes autoritzades.",
+          "area": "Cites, calendaris, reunions i reserves"
+        }
+      ]
+    },
+    {
+      "id": "11",
+      "slug": "human-resources-and-employee-administration",
+      "title": "Recursos humans i administració de personal",
+      "count": 10,
+      "applications": [
+        {
+          "id": "11.01",
+          "area_id": "11",
+          "title": "Redactar descripcions de llocs de treball",
+          "detail": "Amb funcions i habilitats definides pel responsable, TIAP prepara una oferta clara amb el llenguatge aprovat i assenyala criteris ambigus o potencialment discriminatoris per revisar.",
+          "area": "Recursos humans i administració de personal"
+        },
+        {
+          "id": "11.02",
+          "area_id": "11",
+          "title": "Organitzar candidatures rebudes",
+          "detail": "TIAP classifica sol·licituds segons vacant i requisits i prepara fitxes per a selecció, respectant privacitat, conservació de dades i criteris justos.",
+          "area": "Recursos humans i administració de personal"
+        },
+        {
+          "id": "11.03",
+          "area_id": "11",
+          "title": "Concertar entrevistes",
+          "detail": "Després que selecció triï candidats, TIAP consulta agendes, proposa dates, envia invitacions i registra confirmacions i recordatoris permesos.",
+          "area": "Recursos humans i administració de personal"
+        },
+        {
+          "id": "11.04",
+          "area_id": "11",
+          "title": "Preparar llistes d'incorporació d'empleats",
+          "detail": "Quan Recursos Humans confirma una contractació, TIAP reuneix documentació, equips, sol·licituds d'accés i formació, i segueix els passos pendents sense concedir accessos sensibles pel seu compte.",
+          "area": "Recursos humans i administració de personal"
+        },
+        {
+          "id": "11.05",
+          "area_id": "11",
+          "title": "Respondre dubtes habituals dels empleats",
+          "detail": "TIAP localitza formularis de vacances, polítiques o procediments interns autoritzats i deriva a Recursos Humans els assumptes personals o contractuals.",
+          "area": "Recursos humans i administració de personal"
+        },
+        {
+          "id": "11.06",
+          "area_id": "11",
+          "title": "Recollir documents d'empleats de manera segura",
+          "detail": "TIAP sol·licita la documentació pendent, registra allò rebut en ubicacions permeses i envia recordatoris segons les normes de privacitat.",
+          "area": "Recursos humans i administració de personal"
+        },
+        {
+          "id": "11.07",
+          "area_id": "11",
+          "title": "Coordinar sessions de formació",
+          "detail": "TIAP organitza calendaris, distribueix materials aprovats, recull assistències reals i prepara recordatoris i informes per a formació.",
+          "area": "Recursos humans i administració de personal"
+        },
+        {
+          "id": "11.08",
+          "area_id": "11",
+          "title": "Tramitar sol·licituds de vacances i horaris",
+          "detail": "TIAP comprova els camps de la sol·licitud, l'envia al responsable designat i registra la decisió al sistema corresponent.",
+          "area": "Recursos humans i administració de personal"
+        },
+        {
+          "id": "11.09",
+          "area_id": "11",
+          "title": "Controlar caducitat de certificats i formacions",
+          "detail": "TIAP registra dates de renovació, avisa amb antelació i no considera vàlid un certificat sense documentació que ho acrediti.",
+          "area": "Recursos humans i administració de personal"
+        },
+        {
+          "id": "11.10",
+          "area_id": "11",
+          "title": "Preparar comunicacions internes al personal",
+          "detail": "TIAP transforma avisos o polítiques aprovats en missatges clars, organitza l'enviament als equips adequats i registra confirmacions quan correspon.",
+          "area": "Recursos humans i administració de personal"
+        }
+      ]
+    },
+    {
+      "id": "12",
+      "slug": "projects-tasks-and-service-operations",
+      "title": "Projectes, tasques i operacions de servei",
+      "count": 10,
+      "applications": [
+        {
+          "id": "12.01",
+          "area_id": "12",
+          "title": "Obrir ordres de treball a partir de sol·licituds",
+          "detail": "TIAP recull adreça, tipus de servei, data desitjada i adjunts d'una petició i crea un registre inicial per al coordinador.",
+          "area": "Projectes, tasques i operacions de servei"
+        },
+        {
+          "id": "12.02",
+          "area_id": "12",
+          "title": "Assignar sol·licituds segons normes establertes",
+          "detail": "TIAP proposa equip o responsable segons zona, càrrega i especialitat d'acord amb normes reals; els conflictes passen al supervisor.",
+          "area": "Projectes, tasques i operacions de servei"
+        },
+        {
+          "id": "12.03",
+          "area_id": "12",
+          "title": "Controlar terminis de serveis",
+          "detail": "TIAP compara incidències i treballs oberts amb els terminis acordats i avisa abans dels venciments indicant què necessita atenció.",
+          "area": "Projectes, tasques i operacions de servei"
+        },
+        {
+          "id": "12.04",
+          "area_id": "12",
+          "title": "Preparar ordres d'intervenció",
+          "detail": "TIAP reuneix dades d'equip, client, ubicació, problema i seguretat en una ordre de treball perquè la validi el coordinador.",
+          "area": "Projectes, tasques i operacions de servei"
+        },
+        {
+          "id": "12.05",
+          "area_id": "12",
+          "title": "Recollir proves de treballs acabats",
+          "detail": "Quan els tècnics envien notes i fotos, TIAP comprova els documents necessaris, prepara l'informe final i assenyala aprovacions o peces mancants.",
+          "area": "Projectes, tasques i operacions de servei"
+        },
+        {
+          "id": "12.06",
+          "area_id": "12",
+          "title": "Informar els clients de l'avanç dels serveis",
+          "detail": "TIAP consulta estats verificats i envia actualitzacions autoritzades sobre programació, assignació o finalització, reduint consultes repetides.",
+          "area": "Projectes, tasques i operacions de servei"
+        },
+        {
+          "id": "12.07",
+          "area_id": "12",
+          "title": "Fer seguiment de tasques de projectes",
+          "detail": "TIAP agrupa tasques pendents per responsable i data, envia recordatoris i prepara una llista breu d'incidències per al cap de projecte.",
+          "area": "Projectes, tasques i operacions de servei"
+        },
+        {
+          "id": "12.08",
+          "area_id": "12",
+          "title": "Coordinar serveis recurrents",
+          "detail": "Per a manteniments periòdics, TIAP identifica les dates següents, prepara ordres i demana confirmar recursos i disponibilitat del client.",
+          "area": "Projectes, tasques i operacions de servei"
+        },
+        {
+          "id": "12.09",
+          "area_id": "12",
+          "title": "Preparar informes d'avanç de projectes",
+          "detail": "TIAP reuneix fites completades, tasques obertes, dependències i riscos dels registres connectats i assenyala decisions pendents.",
+          "area": "Projectes, tasques i operacions de servei"
+        },
+        {
+          "id": "12.10",
+          "area_id": "12",
+          "title": "Gestionar sol·licituds internes de suport",
+          "detail": "TIAP registra peticions de material, accés, equips o ajuda administrativa, les envia al departament correcte i informa el sol·licitant dels canvis.",
+          "area": "Projectes, tasques i operacions de servei"
+        }
+      ]
+    },
+    {
+      "id": "13",
+      "slug": "industry-production-quality-and-maintenance",
+      "title": "Indústria, producció, qualitat i manteniment",
+      "count": 10,
+      "applications": [
+        {
+          "id": "13.01",
+          "area_id": "13",
+          "title": "Resumir la producció diària",
+          "detail": "TIAP reuneix informes de torn, unitats produïdes, aturades i minves registrades i prepara per al responsable un resum de les diferències respecte de l'objectiu.",
+          "area": "Indústria, producció, qualitat i manteniment"
+        },
+        {
+          "id": "13.02",
+          "area_id": "13",
+          "title": "Registrar una incidència de manteniment",
+          "detail": "Davant una alarma o avís, TIAP obre una incidència amb màquina, símptomes, hora, foto i historial i avisa el tècnic. No controla maquinària perillosa sense disseny i autorització específics.",
+          "area": "Indústria, producció, qualitat i manteniment"
+        },
+        {
+          "id": "13.03",
+          "area_id": "13",
+          "title": "Recordar el manteniment preventiu",
+          "detail": "TIAP revisa el calendari, les hores d'ús i els intervals registrats, prepara feines pròximes i assenyala inspeccions vençudes.",
+          "area": "Indústria, producció, qualitat i manteniment"
+        },
+        {
+          "id": "13.04",
+          "area_id": "13",
+          "title": "Seguir necessitats de recanvis",
+          "detail": "A partir d'una incidència validada, TIAP identifica la referència de la peça, comprova existències i prepara una sol·licitud de compra o avís al magatzem.",
+          "area": "Indústria, producció, qualitat i manteniment"
+        },
+        {
+          "id": "13.05",
+          "area_id": "13",
+          "title": "Reunir documentació de control de qualitat",
+          "detail": "TIAP organitza mesures, registres de lots i certificats aprovats, comprova les dades obligatòries i prepara una carpeta traçable per a qualitat.",
+          "area": "Indústria, producció, qualitat i manteniment"
+        },
+        {
+          "id": "13.06",
+          "area_id": "13",
+          "title": "Avisar de mesures fora de tolerància",
+          "detail": "Amb dades calibrades i connectades adequadament, TIAP compara resultats amb límits definits per l'empresa i avisa el tècnic. Les accions de seguretat segueixen els procediments de planta.",
+          "area": "Indústria, producció, qualitat i manteniment"
+        },
+        {
+          "id": "13.07",
+          "area_id": "13",
+          "title": "Ajudar a localitzar la traçabilitat de lots",
+          "detail": "Amb un número de lot, TIAP troba dates de producció, registres, lots de proveïdors i enviaments vinculats per a l'equip autoritzat.",
+          "area": "Indústria, producció, qualitat i manteniment"
+        },
+        {
+          "id": "13.08",
+          "area_id": "13",
+          "title": "Preparar el relleu entre torns",
+          "detail": "TIAP reuneix notes d'operaris, feines pendents, defectes i estat del manteniment en un informe clar per al torn següent.",
+          "area": "Indústria, producció, qualitat i manteniment"
+        },
+        {
+          "id": "13.09",
+          "area_id": "13",
+          "title": "Organitzar procediments de treball",
+          "detail": "TIAP ajuda a localitzar instruccions i manuals vigents i assenyala els apartats rellevants, sense substituir la formació ni la supervisió de seguretat.",
+          "area": "Indústria, producció, qualitat i manteniment"
+        },
+        {
+          "id": "13.10",
+          "area_id": "13",
+          "title": "Controlar consums i eficiència",
+          "detail": "TIAP combina consums autoritzats d'energia, aigua i materials amb xifres de producció per analitzar tendències i assenyalar anomalies a l'equip tècnic.",
+          "area": "Indústria, producció, qualitat i manteniment"
+        }
+      ]
+    },
+    {
+      "id": "14",
+      "slug": "research-knowledge-and-internal-information",
+      "title": "Recerca, coneixement i informació interna",
+      "count": 10,
+      "applications": [
+        {
+          "id": "14.01",
+          "area_id": "14",
+          "title": "Respondre fent servir documents de l'empresa",
+          "detail": "TIAP consulta catàlegs, manuals i polítiques aprovats, cita la font corresponent i avisa quan no troba una resposta fiable.",
+          "area": "Recerca, coneixement i informació interna"
+        },
+        {
+          "id": "14.02",
+          "area_id": "14",
+          "title": "Investigar un mercat nou",
+          "detail": "TIAP reuneix fonts públiques sobre una regió o sector, identifica competidors, compradors, canals i obstacles i prepara un informe amb enllaços.",
+          "area": "Recerca, coneixement i informació interna"
+        },
+        {
+          "id": "14.03",
+          "area_id": "14",
+          "title": "Comparar possibles proveïdors o socis",
+          "detail": "TIAP reuneix informació pública i facilitada per l'empresa, l'avalua segons criteris acordats i mostra diferències, dubtes i preguntes per decidir.",
+          "area": "Recerca, coneixement i informació interna"
+        },
+        {
+          "id": "14.04",
+          "area_id": "14",
+          "title": "Vigilar novetats del sector",
+          "detail": "Periòdicament, TIAP consulta fonts permeses sobre clients, productes o competència i prepara resums amb enllaços originals.",
+          "area": "Recerca, coneixement i informació interna"
+        },
+        {
+          "id": "14.05",
+          "area_id": "14",
+          "title": "Resumir informes extensos",
+          "detail": "TIAP extreu conclusions de contractes, informes tècnics o estudis llargs, organitza un resum i assenyala les pàgines originals per comprovar-ho.",
+          "area": "Recerca, coneixement i informació interna"
+        },
+        {
+          "id": "14.06",
+          "area_id": "14",
+          "title": "Comparar versions de documents",
+          "detail": "Davant una nova versió de contracte, política o fitxa tècnica, TIAP identifica canvis de text, dates, xifres i condicions i prepara una llista per revisar.",
+          "area": "Recerca, coneixement i informació interna"
+        },
+        {
+          "id": "14.07",
+          "area_id": "14",
+          "title": "Crear una biblioteca de preguntes freqüents",
+          "detail": "TIAP reuneix consultes repetides, respostes aprovades i coneixement intern, els ordena i assenyala mancances o contradiccions al responsable.",
+          "area": "Recerca, coneixement i informació interna"
+        },
+        {
+          "id": "14.08",
+          "area_id": "14",
+          "title": "Preparar recerca abans de reunions",
+          "detail": "Sobre una empresa o tema, TIAP combina registres interns permesos i context públic en una fitxa d'antecedents, dates, dubtes i fonts.",
+          "area": "Recerca, coneixement i informació interna"
+        },
+        {
+          "id": "14.09",
+          "area_id": "14",
+          "title": "Trobar l'origen d'una xifra",
+          "detail": "Si es qüestiona una xifra de vendes o oferta, TIAP localitza els registres, càlculs i dates que la justifiquen per poder comprovar-la.",
+          "area": "Recerca, coneixement i informació interna"
+        },
+        {
+          "id": "14.10",
+          "area_id": "14",
+          "title": "Mantenir actualitzada la base de coneixement",
+          "detail": "TIAP detecta manuals, tarifes o instruccions noves aprovades, proposa actualitzacions i avisa de versions contradictòries o obsoletes.",
+          "area": "Recerca, coneixement i informació interna"
+        }
+      ]
+    },
+    {
+      "id": "15",
+      "slug": "management-reporting-and-business-intelligence",
+      "title": "Informes de direcció i intel·ligència empresarial",
+      "count": 10,
+      "applications": [
+        {
+          "id": "15.01",
+          "area_id": "15",
+          "title": "Preparar un resum executiu diari",
+          "detail": "TIAP reuneix vendes, comandes, incidències i dades operatives autoritzades, les compara amb els objectius i resumeix què ha canviat des d'ahir.",
+          "area": "Informes de direcció i intel·ligència empresarial"
+        },
+        {
+          "id": "15.02",
+          "area_id": "15",
+          "title": "Elaborar un informe setmanal de resultats",
+          "detail": "TIAP combina dades de diversos sistemes, prepara taules o gràfics i explica canvis importants, problemes pendents i decisions sol·licitades a direcció.",
+          "area": "Informes de direcció i intel·ligència empresarial"
+        },
+        {
+          "id": "15.03",
+          "area_id": "15",
+          "title": "Analitzar la rendibilitat dels clients",
+          "detail": "Amb dades fiables d'ingressos i costos, TIAP compara la contribució per client o producte, indica supòsits i destaca comptes per revisar.",
+          "area": "Informes de direcció i intel·ligència empresarial"
+        },
+        {
+          "id": "15.04",
+          "area_id": "15",
+          "title": "Detectar activitat empresarial inusual",
+          "detail": "TIAP compara dades amb llindars o tendències acordades i assenyala devolucions, despeses, cancel·lacions o retards anòmals per investigar-los.",
+          "area": "Informes de direcció i intel·ligència empresarial"
+        },
+        {
+          "id": "15.05",
+          "area_id": "15",
+          "title": "Preparar previsions de vendes",
+          "detail": "TIAP combina oportunitats, comandes confirmades i supòsits aprovats en una projecció identificada com a previsió, mostrant la incertesa sense prometre resultats.",
+          "area": "Informes de direcció i intel·ligència empresarial"
+        },
+        {
+          "id": "15.06",
+          "area_id": "15",
+          "title": "Seguir la captació i fidelització de clients",
+          "detail": "TIAP analitza dades autoritzades del CRM per informar de clients nous, compres repetides, inactivitat i conversió, fent servir definicions estables.",
+          "area": "Informes de direcció i intel·ligència empresarial"
+        },
+        {
+          "id": "15.07",
+          "area_id": "15",
+          "title": "Vigilar la capacitat operativa",
+          "detail": "TIAP compara càrrega prevista, reserves o producció amb la capacitat registrada de persones o equips i avisa de possibles sobrecàrregues.",
+          "area": "Informes de direcció i intel·ligència empresarial"
+        },
+        {
+          "id": "15.08",
+          "area_id": "15",
+          "title": "Explicar canvis en les despeses",
+          "detail": "TIAP classifica despeses autoritzades, mostra augments respecte de períodes o pressupostos i enllaça les operacions que els justifiquen.",
+          "area": "Informes de direcció i intel·ligència empresarial"
+        },
+        {
+          "id": "15.09",
+          "area_id": "15",
+          "title": "Comparar resultats entre seus o territoris",
+          "detail": "TIAP reuneix dades equivalents de diferents ubicacions i compara activitat, vendes o serveis, advertint de diferències en la qualitat de les dades.",
+          "area": "Informes de direcció i intel·ligència empresarial"
+        },
+        {
+          "id": "15.10",
+          "area_id": "15",
+          "title": "Preparar un informe només d'excepcions",
+          "detail": "TIAP aplica regles aprovades i comunica només assumptes que requereixen acció: autoritzacions mancants, terminis, desviacions o clients urgents sense resposta.",
+          "area": "Informes de direcció i intel·ligència empresarial"
+        }
+      ]
+    },
+    {
+      "id": "16",
+      "slug": "gestor-as-accountants-law-firms-and-professional-offices",
+      "title": "Gestories, comptables, bufets i despatxos professionals",
+      "count": 10,
+      "applications": [
+        {
+          "id": "16.01",
+          "area_id": "16",
+          "title": "Sol·licitar documentació pendent als clients",
+          "detail": "La gestoria indica quins documents necessita. TIAP revisa registres, detecta mancances, envia sol·licituds personalitzades autoritzades i registra allò rebut.",
+          "area": "Gestories, comptables, bufets i despatxos professionals"
+        },
+        {
+          "id": "16.02",
+          "area_id": "16",
+          "title": "Classificar factures i rebuts per client",
+          "detail": "TIAP identifica client i període, extreu imports i desa els documents a l'expedient corresponent, marcant atribucions dubtoses o arxius il·legibles.",
+          "area": "Gestories, comptables, bufets i despatxos professionals"
+        },
+        {
+          "id": "16.03",
+          "area_id": "16",
+          "title": "Preparar la incorporació de clients nous",
+          "detail": "Després d'acceptar un client, TIAP envia llistes adequades d'identificació, autoritzacions i documents del servei, registra respostes i avisa del que queda pendent.",
+          "area": "Gestories, comptables, bufets i despatxos professionals"
+        },
+        {
+          "id": "16.04",
+          "area_id": "16",
+          "title": "Mantenir calendaris de presentació i renovacions",
+          "detail": "TIAP controla dates per client, recorda terminis i assenyala expedients incomplets; les obligacions fiscals o legals que requereixen criteri queden en mans professionals.",
+          "area": "Gestories, comptables, bufets i despatxos professionals"
+        },
+        {
+          "id": "16.05",
+          "area_id": "16",
+          "title": "Organitzar expedients professionals",
+          "detail": "TIAP vincula comunicacions, documents, notes i dates al client i assumpte correctes dins del sistema aprovat, respectant confidencialitat i permisos.",
+          "area": "Gestories, comptables, bufets i despatxos professionals"
+        },
+        {
+          "id": "16.06",
+          "area_id": "16",
+          "title": "Redactar actualitzacions habituals per a clients",
+          "detail": "Amb estats verificats i plantilles aprovades, TIAP prepara missatges clars de documents, cites i tràmits. El professional revisa assessorament i assumptes delicats.",
+          "area": "Gestories, comptables, bufets i despatxos professionals"
+        },
+        {
+          "id": "16.07",
+          "area_id": "16",
+          "title": "Resumir canvis en documents del client",
+          "detail": "TIAP compara contractes i documents corporatius, presenta clàusules, dates, noms o xifres canviades per a valoració professional, sense substituir el jurista.",
+          "area": "Gestories, comptables, bufets i despatxos professionals"
+        },
+        {
+          "id": "16.08",
+          "area_id": "16",
+          "title": "Coordinar cites de clients",
+          "detail": "TIAP gestiona peticions de reunió, consulta l'agenda de l'assessor adequat, confirma cites i prepara la llista de documents pendents.",
+          "area": "Gestories, comptables, bufets i despatxos professionals"
+        },
+        {
+          "id": "16.09",
+          "area_id": "16",
+          "title": "Preparar una visió de la feina de diversos clients",
+          "detail": "TIAP agrega tasques, documentació pendent i terminis interns d'expedients autoritzats, sense compartir informació confidencial entre clients.",
+          "area": "Gestories, comptables, bufets i despatxos professionals"
+        },
+        {
+          "id": "16.10",
+          "area_id": "16",
+          "title": "Reunir proves per a revisió professional",
+          "detail": "TIAP organitza correspondència, justificants, càlculs i llistes de control en un expedient ordenat per facilitar la validació del comptable, advocat o assessor.",
+          "area": "Gestories, comptables, bufets i despatxos professionals"
+        }
+      ]
+    },
+    {
+      "id": "17",
+      "slug": "hotels-restaurants-and-hospitality",
+      "title": "Hotels, restaurants i hostaleria",
+      "count": 10,
+      "applications": [
+        {
+          "id": "17.01",
+          "area_id": "17",
+          "title": "Atendre consultes de reserva directes",
+          "detail": "TIAP consulta disponibilitat i informació aprovades per respondre sobre dates, habitacions, accessibilitat o taules, i confirma reserves només quan el sistema les registra correctament.",
+          "area": "Hotels, restaurants i hostaleria"
+        },
+        {
+          "id": "17.02",
+          "area_id": "17",
+          "title": "Preparar missatges abans de l'arribada",
+          "detail": "Amb una reserva confirmada, TIAP envia informació aprovada sobre entrada, aparcament, accessos, instal·lacions i documentació en l'idioma compatible de l'hoste.",
+          "area": "Hotels, restaurants i hostaleria"
+        },
+        {
+          "id": "17.03",
+          "area_id": "17",
+          "title": "Coordinar consultes de grups i esdeveniments",
+          "detail": "TIAP recull participants, data, necessitats tècniques i pressupost per a reunions o celebracions, i prepara una fitxa i proposta inicial per al responsable.",
+          "area": "Hotels, restaurants i hostaleria"
+        },
+        {
+          "id": "17.04",
+          "area_id": "17",
+          "title": "Respondre coherentment preguntes de restaurants",
+          "detail": "TIAP facilita horaris verificats, normes de reserva, carta i contactes. Els dubtes sobre al·lèrgies que requereixen garanties passen al personal qualificat.",
+          "area": "Hotels, restaurants i hostaleria"
+        },
+        {
+          "id": "17.05",
+          "area_id": "17",
+          "title": "Organitzar respostes a ressenyes",
+          "detail": "TIAP agrupa opinions per temes i redacta respostes corteses i personalitzades basades en fets, derivant reclamacions i compensacions al responsable.",
+          "area": "Hotels, restaurants i hostaleria"
+        },
+        {
+          "id": "17.06",
+          "area_id": "17",
+          "title": "Fer seguiment després d'una estada o àpat",
+          "detail": "Per canals permesos, TIAP envia agraïments o sol·licituds d'opinió i registra les respostes, respectant consentiments i preferències.",
+          "area": "Hotels, restaurants i hostaleria"
+        },
+        {
+          "id": "17.07",
+          "area_id": "17",
+          "title": "Coordinar cancel·lacions i llistes d'espera",
+          "detail": "Quan es cancel·la una reserva en un sistema compatible, TIAP actualitza el registre i pot oferir la plaça lliure als clients en espera segons les normes aprovades.",
+          "area": "Hotels, restaurants i hostaleria"
+        },
+        {
+          "id": "17.08",
+          "area_id": "17",
+          "title": "Resumir compres de cuina i proveïdors",
+          "detail": "TIAP reuneix sol·licituds autoritzades, comprova referències i quantitats i prepara comandes de compra consolidades per a l'hotel o restaurant.",
+          "area": "Hotels, restaurants i hostaleria"
+        },
+        {
+          "id": "17.09",
+          "area_id": "17",
+          "title": "Preparar informes per als canvis de torn",
+          "detail": "TIAP reuneix arribades, sortides, reserves, peticions especials i incidències verificades en un resum breu de recepció o servei.",
+          "area": "Hotels, restaurants i hostaleria"
+        },
+        {
+          "id": "17.10",
+          "area_id": "17",
+          "title": "Atendre hostes en diversos idiomes",
+          "detail": "TIAP tradueix informació aprovada, respon consultes habituals en idiomes compatibles i deriva queixes delicades o assumptes de seguretat a empleats.",
+          "area": "Hotels, restaurants i hostaleria"
+        }
+      ]
+    },
+    {
+      "id": "18",
+      "slug": "shops-retail-and-e-commerce",
+      "title": "Comerços, botigues i comerç electrònic",
+      "count": 10,
+      "applications": [
+        {
+          "id": "18.01",
+          "area_id": "18",
+          "title": "Respondre preguntes sobre productes en línia",
+          "detail": "TIAP consulta el catàleg i l'estoc aprovats per respondre sobre mides, compatibilitat, disponibilitat i lliurament, indicant quan falten dades.",
+          "area": "Comerços, botigues i comerç electrònic"
+        },
+        {
+          "id": "18.02",
+          "area_id": "18",
+          "title": "Mantenir fitxes de productes en botigues en línia",
+          "detail": "TIAP redacta descripcions, especificacions i traduccions coherents amb dades aprovades, i prepara els canvis per revisar-los abans de publicar.",
+          "area": "Comerços, botigues i comerç electrònic"
+        },
+        {
+          "id": "18.03",
+          "area_id": "18",
+          "title": "Ajudar amb devolucions de clients",
+          "detail": "TIAP vincula la sol·licitud a la comanda, revisa la política de la botiga, recull documents i crea l'expedient sense fer reemborsaments fora dels seus permisos.",
+          "area": "Comerços, botigues i comerç electrònic"
+        },
+        {
+          "id": "18.04",
+          "area_id": "18",
+          "title": "Respondre missatges de marketplaces",
+          "detail": "Mitjançant integracions compatibles, TIAP classifica consultes i prepara o envia respostes autoritzades d'acord amb les normes del marketplace i la botiga.",
+          "area": "Comerços, botigues i comerç electrònic"
+        },
+        {
+          "id": "18.05",
+          "area_id": "18",
+          "title": "Recuperar compres abandonades quan sigui legal",
+          "detail": "Amb permisos i dades vàlides, TIAP prepara missatges permesos sobre cistelles no finalitzades, respectant baixes i límits de comunicació.",
+          "area": "Comerços, botigues i comerç electrònic"
+        },
+        {
+          "id": "18.06",
+          "area_id": "18",
+          "title": "Detectar diferències en catàlegs i preus",
+          "detail": "TIAP compara dades mestres amb els canals de venda i assenyala tarifes incoherents, fotos absents, descripcions errònies o productes no disponibles.",
+          "area": "Comerços, botigues i comerç electrònic"
+        },
+        {
+          "id": "18.07",
+          "area_id": "18",
+          "title": "Preparar materials de campanyes promocionals",
+          "detail": "Per a ofertes aprovades, TIAP prepara correus, textos per a bàners, seleccions de productes i calendari, verificant descomptes i estoc documentats.",
+          "area": "Comerços, botigues i comerç electrònic"
+        },
+        {
+          "id": "18.08",
+          "area_id": "18",
+          "title": "Analitzar compres de clients habituals",
+          "detail": "TIAP resumeix freqüència de compra, categories preferides i clients inactius a partir de dades autoritzades per donar suport a la fidelització.",
+          "area": "Comerços, botigues i comerç electrònic"
+        },
+        {
+          "id": "18.09",
+          "area_id": "18",
+          "title": "Coordinar avisos de preparació i lliurament",
+          "detail": "TIAP consulta els registres de magatzem i transport de comandes acceptades i comunica estats o avisa davant incidències.",
+          "area": "Comerços, botigues i comerç electrònic"
+        },
+        {
+          "id": "18.10",
+          "area_id": "18",
+          "title": "Reunir consultes de diversos canals",
+          "detail": "TIAP centralitza sol·licituds de correus, formularis, xats i marketplaces autoritzats en una cua única per reduir pèrdues i duplicitats.",
+          "area": "Comerços, botigues i comerç electrònic"
+        }
+      ]
+    },
+    {
+      "id": "19",
+      "slug": "real-estate-rentals-and-property-management",
+      "title": "Immobiliàries, lloguers i gestió de propietats",
+      "count": 9,
+      "applications": [
+        {
+          "id": "19.01",
+          "area_id": "19",
+          "title": "Qualificar consultes immobiliàries",
+          "detail": "TIAP recull pressupost, zona, tipus d'immoble, terminis i preferències de contacte i registra l'interès del comprador o llogater al CRM.",
+          "area": "Immobiliàries, lloguers i gestió de propietats"
+        },
+        {
+          "id": "19.02",
+          "area_id": "19",
+          "title": "Relacionar clients amb immobles disponibles",
+          "detail": "TIAP compara requisits amb la cartera autoritzada, crea una selecció i explica les coincidències sense inventar propietats inexistents.",
+          "area": "Immobiliàries, lloguers i gestió de propietats"
+        },
+        {
+          "id": "19.03",
+          "area_id": "19",
+          "title": "Concertar visites a immobles",
+          "detail": "TIAP consulta agendes d'agents, proposa horaris i confirma visites només quan queden registrades al sistema de reserves.",
+          "area": "Immobiliàries, lloguers i gestió de propietats"
+        },
+        {
+          "id": "19.04",
+          "area_id": "19",
+          "title": "Preparar descripcions d'immobles",
+          "detail": "Amb dades verificades i fotos aprovades, TIAP redacta anuncis per a webs i portals. L'agència revisa afirmacions jurídicament rellevants i la publicació.",
+          "area": "Immobiliàries, lloguers i gestió de propietats"
+        },
+        {
+          "id": "19.05",
+          "area_id": "19",
+          "title": "Recollir documents d'operacions immobiliàries",
+          "detail": "TIAP sol·licita documents necessaris, registra allò rebut i assenyala mancances o incoherències amb seguretat adequada per a dades personals i financeres.",
+          "area": "Immobiliàries, lloguers i gestió de propietats"
+        },
+        {
+          "id": "19.06",
+          "area_id": "19",
+          "title": "Registrar avisos de manteniment de llogaters",
+          "detail": "TIAP rep incidències com fuites o fallades de calefacció, recull ubicació, urgència, contacte i fotos, i avisa l'administrador o professional autoritzat.",
+          "area": "Immobiliàries, lloguers i gestió de propietats"
+        },
+        {
+          "id": "19.07",
+          "area_id": "19",
+          "title": "Controlar dates i renovacions de lloguers",
+          "detail": "TIAP registra dates contractuals i avisos acordats, recorda terminis a l'agent i prepara esborranys per a revisió jurídica quan correspon.",
+          "area": "Immobiliàries, lloguers i gestió de propietats"
+        },
+        {
+          "id": "19.08",
+          "area_id": "19",
+          "title": "Organitzar informes per a propietaris",
+          "detail": "TIAP reuneix ocupació, manteniment, cobraments i assumptes pendents en informes periòdics, diferenciant pagaments rebuts d'imports encara deguts.",
+          "area": "Immobiliàries, lloguers i gestió de propietats"
+        },
+        {
+          "id": "19.09",
+          "area_id": "19",
+          "title": "Investigar anuncis del mercat local",
+          "detail": "TIAP compara ofertes públiques permeses i característiques d'immobles i prepara informes, diferenciant preus anunciats d'operacions realment tancades.",
+          "area": "Immobiliàries, lloguers i gestió de propietats"
+        }
+      ]
+    },
+    {
+      "id": "20",
+      "slug": "clinics-and-appointment-based-care-businesses-administration-only",
+      "title": "Clíniques i negocis amb cita — només administració",
+      "count": 9,
+      "applications": [
+        {
+          "id": "20.01",
+          "area_id": "20",
+          "title": "Gestionar sol·licituds administratives de cites clíniques",
+          "detail": "TIAP recull tipus de cita, centre i horari preferit i consulta agendes autoritzades sense diagnosticar ni donar consells clínics.",
+          "area": "Clíniques i negocis amb cita — només administració"
+        },
+        {
+          "id": "20.02",
+          "area_id": "20",
+          "title": "Enviar recordatoris i instruccions de visita",
+          "detail": "TIAP envia informació logística aprovada sobre hora, accés i documents per canals protegits i només amb les dades necessàries.",
+          "area": "Clíniques i negocis amb cita — només administració"
+        },
+        {
+          "id": "20.03",
+          "area_id": "20",
+          "title": "Coordinar cancel·lacions i llistes d'espera clíniques",
+          "detail": "En anul·lar-se una cita, TIAP actualitza el sistema i pot oferir el lloc a pacients en espera segons les normes del centre.",
+          "area": "Clíniques i negocis amb cita — només administració"
+        },
+        {
+          "id": "20.04",
+          "area_id": "20",
+          "title": "Comprovar formularis administratius incomplets",
+          "detail": "TIAP verifica la presència de dades de contacte, assegurances o consentiments i assenyala omissions a administració, sense interpretar informació mèdica.",
+          "area": "Clíniques i negocis amb cita — només administració"
+        },
+        {
+          "id": "20.05",
+          "area_id": "20",
+          "title": "Respondre preguntes no clíniques del centre",
+          "detail": "TIAP informa sobre horaris, accessos, pagaments i cites; les preguntes mèdiques, símptomes o urgències es remeten a personal sanitari o emergències.",
+          "area": "Clíniques i negocis amb cita — només administració"
+        },
+        {
+          "id": "20.06",
+          "area_id": "20",
+          "title": "Derivar missatges de pacients a l'empleat adequat",
+          "detail": "TIAP distingeix gestions de facturació, agenda, documentació i assumptes clínics i transmet informació sensible per canals segurs aprovats.",
+          "area": "Clíniques i negocis amb cita — només administració"
+        },
+        {
+          "id": "20.07",
+          "area_id": "20",
+          "title": "Organitzar documents administratius de facturació clínica",
+          "detail": "TIAP relaciona serveis administratius, factures i pagaments, comprova dades mancants i prepara revisions per a l'equip de facturació.",
+          "area": "Clíniques i negocis amb cita — només administració"
+        },
+        {
+          "id": "20.08",
+          "area_id": "20",
+          "title": "Preparar informes de càrrega administrativa clínica",
+          "detail": "TIAP resumeix cites, cancel·lacions, sol·licituds pendents i retards amb dades autoritzades i adequadament minimitzades.",
+          "area": "Clíniques i negocis amb cita — només administració"
+        },
+        {
+          "id": "20.09",
+          "area_id": "20",
+          "title": "Donar suport a recepció multilingüe en centres sanitaris",
+          "detail": "TIAP atén gestions rutinàries de cites en idiomes compatibles, deixant la seguretat del pacient, el consentiment mèdic i les decisions clíniques als professionals.",
+          "area": "Clíniques i negocis amb cita — només administració"
+        }
+      ]
+    },
+    {
+      "id": "21",
+      "slug": "schools-training-centers-and-member-organizations",
+      "title": "Centres educatius, formació i associacions",
+      "count": 8,
+      "applications": [
+        {
+          "id": "21.01",
+          "area_id": "21",
+          "title": "Respondre consultes sobre cursos o associacions",
+          "detail": "TIAP consulta programes, dates, quotes i requisits aprovats i respon preguntes habituals, traslladant els casos especials a administració.",
+          "area": "Centres educatius, formació i associacions"
+        },
+        {
+          "id": "21.02",
+          "area_id": "21",
+          "title": "Ajudar a inscriure's",
+          "detail": "TIAP sol·licita formularis, comprova dades mancants i prepara la inscripció al sistema, deixant l'admissió definitiva al personal autoritzat.",
+          "area": "Centres educatius, formació i associacions"
+        },
+        {
+          "id": "21.03",
+          "area_id": "21",
+          "title": "Coordinar calendaris de cursos",
+          "detail": "TIAP publica horaris aprovats, comprova aules i professors registrats i comunica canvis de programació autoritzats.",
+          "area": "Centres educatius, formació i associacions"
+        },
+        {
+          "id": "21.04",
+          "area_id": "21",
+          "title": "Enviar recordatoris de classes i esdeveniments",
+          "detail": "TIAP utilitza llistes i horaris autoritzats per enviar avisos, indicacions d'accés i canvis aprovats als participants.",
+          "area": "Centres educatius, formació i associacions"
+        },
+        {
+          "id": "21.05",
+          "area_id": "21",
+          "title": "Preparar resums de materials formatius",
+          "detail": "A partir de documents aprovats pel professor, TIAP prepara apunts, preguntes i exercicis per revisar-los, sense substituir l'avaluació docent.",
+          "area": "Centres educatius, formació i associacions"
+        },
+        {
+          "id": "21.06",
+          "area_id": "21",
+          "title": "Ajudar en l'emissió de certificats",
+          "detail": "TIAP comprova assistència o finalització en registres autoritzats i prepara o tramita certificats segons el procés d'emissió aprovat.",
+          "area": "Centres educatius, formació i associacions"
+        },
+        {
+          "id": "21.07",
+          "area_id": "21",
+          "title": "Coordinar renovacions d'associacions",
+          "detail": "TIAP controla venciments de quotes i registres de pagament autoritzats, prepara recordatoris i avisa quan dades o requisits necessiten revisió.",
+          "area": "Centres educatius, formació i associacions"
+        },
+        {
+          "id": "21.08",
+          "area_id": "21",
+          "title": "Gestionar inscripcions a esdeveniments",
+          "detail": "TIAP rep sol·licituds, confirma places a través del sistema connectat, envia instruccions i prepara llistes actualitzades d'assistents.",
+          "area": "Centres educatius, formació i associacions"
+        }
+      ]
+    },
+    {
+      "id": "22",
+      "slug": "international-business-and-multilingual-operations",
+      "title": "Negocis internacionals i operacions multilingües",
+      "count": 9,
+      "applications": [
+        {
+          "id": "22.01",
+          "area_id": "22",
+          "title": "Respondre consultes de clients internacionals",
+          "detail": "TIAP interpreta missatges en idiomes compatibles, comprova dades de l'empresa i prepara respostes culturalment adequades, assenyalant dubtes o condicions al responsable.",
+          "area": "Negocis internacionals i operacions multilingües"
+        },
+        {
+          "id": "22.02",
+          "area_id": "22",
+          "title": "Traduir documents comercials de manera coherent",
+          "detail": "TIAP utilitza un glossari aprovat per traduir catàlegs, ofertes i correus, mantenint noms de productes i especificacions. Els contractes importants requereixen revisió especialitzada.",
+          "area": "Negocis internacionals i operacions multilingües"
+        },
+        {
+          "id": "22.03",
+          "area_id": "22",
+          "title": "Coordinar consultes a proveïdors estrangers",
+          "detail": "TIAP reuneix especificacions, certificacions, quantitats, Incoterms i destinació en sol·licituds clares i organitza respostes de proveïdors entre idiomes i fusos horaris.",
+          "area": "Negocis internacionals i operacions multilingües"
+        },
+        {
+          "id": "22.04",
+          "area_id": "22",
+          "title": "Preparar documentació d'exportació",
+          "detail": "Amb dades fiables, TIAP redacta factures comercials, llistes d'embalatge i documents d'enviament. La classificació duanera i les obligacions legals passen a especialistes.",
+          "area": "Negocis internacionals i operacions multilingües"
+        },
+        {
+          "id": "22.05",
+          "area_id": "22",
+          "title": "Comprovar consultes comercials internacionals",
+          "detail": "Abans de transmetre una oportunitat d'exportació, TIAP revisa destinació, comprador, quantitats, embalatge, dates i condicions de lliurament per detectar dades mancants.",
+          "area": "Negocis internacionals i operacions multilingües"
+        },
+        {
+          "id": "22.06",
+          "area_id": "22",
+          "title": "Coordinar reunions entre fusos horaris",
+          "detail": "TIAP compara disponibilitats als fusos horaris configurats, proposa horaris i envia invitacions amb l'hora local correcta.",
+          "area": "Negocis internacionals i operacions multilingües"
+        },
+        {
+          "id": "22.07",
+          "area_id": "22",
+          "title": "Preparar comparatives de distribuïdors",
+          "detail": "TIAP compara possibles distribuïdors per territori, cobertura, cartera i condicions amb dades públiques i propostes, diferenciant proves d'afirmacions comercials.",
+          "area": "Negocis internacionals i operacions multilingües"
+        },
+        {
+          "id": "22.08",
+          "area_id": "22",
+          "title": "Adaptar pàgines de productes per a altres països",
+          "detail": "TIAP prepara fitxes i preguntes freqüents en altres idiomes a partir d'informació aprovada i assenyala termes que requereixen revisió legal, cultural o tècnica.",
+          "area": "Negocis internacionals i operacions multilingües"
+        },
+        {
+          "id": "22.09",
+          "area_id": "22",
+          "title": "Coordinar comunicacions postvenda internacionals",
+          "detail": "TIAP relaciona queixes, enviaments i documents, tradueix informació rutinària i deriva disputes contractuals, de qualitat o duaneres a especialistes.",
+          "area": "Negocis internacionals i operacions multilingües"
+        }
+      ]
+    },
+    {
+      "id": "23",
+      "slug": "internal-it-support-and-connected-business-systems",
+      "title": "Suport informàtic intern i sistemes empresarials",
+      "count": 9,
+      "applications": [
+        {
+          "id": "23.01",
+          "area_id": "23",
+          "title": "Rebre sol·licituds internes d'informàtica",
+          "detail": "TIAP recull sistema afectat, símptomes, dispositiu i urgència mitjançant un canal aprovat, obre un tiquet i el dirigeix a l'equip tècnic adequat.",
+          "area": "Suport informàtic intern i sistemes empresarials"
+        },
+        {
+          "id": "23.02",
+          "area_id": "23",
+          "title": "Respondre preguntes informàtiques bàsiques",
+          "detail": "TIAP consulta guies internes autoritzades i proporciona passos aprovats per a dubtes senzills, traslladant incidències fora del seu abast a l'equip tècnic.",
+          "area": "Suport informàtic intern i sistemes empresarials"
+        },
+        {
+          "id": "23.03",
+          "area_id": "23",
+          "title": "Coordinar sol·licituds de comptes de programari",
+          "detail": "TIAP registra peticions de comptes nous, identifica el responsable que els ha d'aprovar i les envia a informàtica, sense saltar-se controls d'accés.",
+          "area": "Suport informàtic intern i sistemes empresarials"
+        },
+        {
+          "id": "23.04",
+          "area_id": "23",
+          "title": "Preparar tasques informàtiques d'altes i baixes",
+          "detail": "Quan Recursos Humans confirma una incorporació o sortida, TIAP organitza llistes de comptes, equips i permisos per als administradors i registra allò completat.",
+          "area": "Suport informàtic intern i sistemes empresarials"
+        },
+        {
+          "id": "23.05",
+          "area_id": "23",
+          "title": "Resumir alertes de sistemes per al tècnic",
+          "detail": "TIAP reuneix notificacions permeses, agrupa incidències relacionades i prepara un resum amb dates, sistemes afectats i enllaços de diagnòstic.",
+          "area": "Suport informàtic intern i sistemes empresarials"
+        },
+        {
+          "id": "23.06",
+          "area_id": "23",
+          "title": "Seguir sol·licituds de canvis aprovades",
+          "detail": "TIAP registra canvis proposats, autoritzacions, dates i proves, i recorda etapes pendents al tècnic sense executar modificacions pel seu compte.",
+          "area": "Suport informàtic intern i sistemes empresarials"
+        },
+        {
+          "id": "23.07",
+          "area_id": "23",
+          "title": "Sincronitzar informació habitual entre sistemes",
+          "detail": "Quan les integracions ho permeten, TIAP copia o actualitza registres empresarials aprovats no sensibles, detecta duplicats i avisa de fallades.",
+          "area": "Suport informàtic intern i sistemes empresarials"
+        },
+        {
+          "id": "23.08",
+          "area_id": "23",
+          "title": "Preparar informes de revisió d'accessos",
+          "detail": "TIAP crea llistes d'usuaris i permisos registrats en directoris autoritzats perquè els revisin els responsables; les modificacions segueixen les autoritzacions de seguretat.",
+          "area": "Suport informàtic intern i sistemes empresarials"
+        },
+        {
+          "id": "23.09",
+          "area_id": "23",
+          "title": "Avisar de còpies de seguretat o tasques fallides",
+          "detail": "Si un sistema de seguiment aprovat notifica un error de còpia o transferència, TIAP registra la incidència i avisa el responsable, sense donar per correctes tasques no verificades.",
+          "area": "Suport informàtic intern i sistemes empresarials"
+        }
+      ]
+    },
+    {
+      "id": "24",
+      "slug": "contracts-compliance-and-controlled-processes",
+      "title": "Contractes, compliment i processos controlats",
+      "count": 9,
+      "applications": [
+        {
+          "id": "24.01",
+          "area_id": "24",
+          "title": "Controlar caducitat i renovació de contractes",
+          "detail": "TIAP desa dates rellevants d'acords aprovats, vincula els originals i recorda els terminis al responsable comercial o jurídic.",
+          "area": "Contractes, compliment i processos controlats"
+        },
+        {
+          "id": "24.02",
+          "area_id": "24",
+          "title": "Verificar que hi hagi les autoritzacions necessàries",
+          "detail": "Abans d'un procés d'especial importància, TIAP comprova que la persona designada ha aprovat l'acció i les dades; si falta autorització, s'atura i la demana.",
+          "area": "Contractes, compliment i processos controlats"
+        },
+        {
+          "id": "24.03",
+          "area_id": "24",
+          "title": "Comparar contractes nous amb plantilles aprovades",
+          "detail": "TIAP assenyala canvis en pagaments, terminis, parts i obligacions respecte d'una plantilla. Una persona qualificada en valora la importància jurídica i aprova el text.",
+          "area": "Contractes, compliment i processos controlats"
+        },
+        {
+          "id": "24.04",
+          "area_id": "24",
+          "title": "Organitzar sol·licituds de privacitat i protecció de dades",
+          "detail": "TIAP registra sol·licituds administratives autoritzades i les envia de manera segura al responsable de privacitat; la comprovació de drets i les respostes legals continuen sota control humà.",
+          "area": "Contractes, compliment i processos controlats"
+        },
+        {
+          "id": "24.05",
+          "area_id": "24",
+          "title": "Mantenir carpetes de proves de compliment",
+          "detail": "TIAP verifica que documents, autoritzacions i registres obligatoris estiguin complets i prepara els justificants per a auditories internes o externes.",
+          "area": "Contractes, compliment i processos controlats"
+        },
+        {
+          "id": "24.06",
+          "area_id": "24",
+          "title": "Controlar confirmacions internes periòdiques",
+          "detail": "TIAP recorda a empleats o proveïdors que confirmin polítiques o llistes de control i registra les respostes reals, sense inventar acceptacions.",
+          "area": "Contractes, compliment i processos controlats"
+        },
+        {
+          "id": "24.07",
+          "area_id": "24",
+          "title": "Gestionar consentiments i preferències de contacte",
+          "detail": "TIAP comprova preferències i llistes d'exclusió abans de campanyes autoritzades i registra baixes en sistemes compatibles per aturar comunicacions.",
+          "area": "Contractes, compliment i processos controlats"
+        },
+        {
+          "id": "24.08",
+          "area_id": "24",
+          "title": "Detectar accions de risc",
+          "detail": "TIAP pot aturar peticions amb canvis de compte, destrucció de dades, compromisos inusuals o destinataris desconeguts i demanar comprovació humana.",
+          "area": "Contractes, compliment i processos controlats"
+        },
+        {
+          "id": "24.09",
+          "area_id": "24",
+          "title": "Preparar un registre d'activitat traçable",
+          "detail": "TIAP registra orígens, dades extretes, decisions, autoritzacions, accions, resultats i errors segons les normes acordades d'accés i conservació.",
+          "area": "Contractes, compliment i processos controlats"
+        }
+      ]
+    }
+  ],
+  "disclaimer": "Els exemples mostren possibilitats, no paquets prefabricats ni capacitats garantides. Durant l’estudi comprovem viabilitat, permisos, proteccions i ús lícit de les dades abans de proposar un TIAP definit. El client personalitza la funció escollida dins de l’abast avaluat i fixa instruccions, qualitat, supervisió i aprovacions. Les accions externes requereixen aprovació humana per defecte, llevat d’autorització expressa."
+}

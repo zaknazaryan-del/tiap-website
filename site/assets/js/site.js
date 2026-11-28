@@ -1,0 +1,135 @@
+/* TIAP.es — intentionally plain JS: no tracking, no external runtime dependencies. */
+/* Fill these ONLY with the verified public business details before launch. */
+const CONTACT_DATA = {
+  address: '',
+  email: '',
+  phone: '',
+  whatsappNumber: '', // E.164 digits, no plus/spaces, example format only: 34xxxxxxxxx
+  instagramUrl: ''     // verified official Instagram profile URL
+};
+/* Requires approved published privacy notices and Netlify form notifications. */
+const FORMS_ENABLED = false;
+
+(function(){
+  'use strict';
+  const body = document.body;
+  const lang = body.dataset.lang || 'es';
+  const query = new URLSearchParams(location.search);
+  const menuButton=document.querySelector('.menu-toggle');
+  const mobileNav=document.querySelector('#mobile-nav');
+  if(menuButton&&mobileNav){
+    menuButton.addEventListener('click',()=>{
+      const expanded=menuButton.getAttribute('aria-expanded')==='true';
+      menuButton.setAttribute('aria-expanded',String(!expanded));
+      mobileNav.hidden=expanded;
+    });
+    mobileNav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{mobileNav.hidden=true;menuButton.setAttribute('aria-expanded','false')}));
+  }
+  document.querySelectorAll('.brand-img').forEach(img=>{
+    const brand=img.closest('.brand'), fallback=brand.querySelector('.brand-text');
+    img.addEventListener('load',()=>{img.style.display='block';fallback.style.display='none'});
+    img.addEventListener('error',()=>{img.style.display='none';fallback.style.display='flex'});
+    if(img.complete&&img.naturalWidth>0){img.style.display='block';fallback.style.display='none'}
+  });
+  document.querySelectorAll('.visual-frame picture img').forEach(img=>{
+    const frame=img.closest('.visual-frame');
+    img.addEventListener('load',()=>frame.classList.add('photo-loaded'));
+    img.addEventListener('error',()=>frame.classList.remove('photo-loaded'));
+    if(img.complete&&img.naturalWidth>0)frame.classList.add('photo-loaded');
+  });
+
+  const cat=document.getElementById('catalogue-ui');
+  if(cat){
+    const search=cat.querySelector('#catalogue-search');
+    const familySel=cat.querySelector('#family-filter');
+    const clear=cat.querySelector('#clear-filters');
+    const counter=cat.querySelector('#catalogue-results');
+    const families=[...cat.querySelectorAll('.catalogue-family')];
+    const areas=[...cat.querySelectorAll('.category')];
+    const items=[...cat.querySelectorAll('.catalogue-item')];
+    const normalize=s=>(s||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLocaleLowerCase();
+    let lastSearch='';
+    const apply=()=>{
+      const term=normalize(search.value.trim());
+      const selected=familySel.value;
+      let count=0;
+      areas.forEach(area=>{
+        const allowed=selected==='all'||area.dataset.family===selected;
+        let matches=0;
+        area.querySelectorAll('.catalogue-item').forEach(item=>{
+          const hit=allowed&&(!term||normalize(item.dataset.search).includes(term));
+          item.hidden=!hit;
+          if(hit){matches++;count++}
+        });
+        area.hidden=matches===0;
+        if(term){area.open=matches>0}else if(lastSearch){area.open=false}
+      });
+      families.forEach(f=>{f.hidden=![...f.querySelectorAll('.category')].some(a=>!a.hidden)});
+      counter.textContent=`${count} ${cat.dataset.resultsWord}`;
+      lastSearch=term;
+    };
+    search.addEventListener('input',apply);
+    familySel.addEventListener('change',apply);
+    clear.addEventListener('click',()=>{search.value='';familySel.value='all';apply();search.focus()});
+    apply();
+    const anchor=new URL(location.href).hash;
+    if(anchor==='\#sales'||anchor==='\#administration'||anchor==='\#operations'){
+      // Hero job section anchors, if present, take precedence.
+      const node=document.querySelector(anchor);
+      if(node)requestAnimationFrame(()=>node.scrollIntoView({block:'start'}));
+    }
+  }
+
+  const studyPanel=document.getElementById('apply-for-study');
+  const generalPanel=document.getElementById('general-contact');
+  const confirmation=document.getElementById('form-confirmation');
+  if(studyPanel&&generalPanel){
+    const toggle=()=>{
+      const general=location.hash==='#general-contact';
+      studyPanel.hidden=general;
+      generalPanel.hidden=!general;
+      if(location.hash==='#apply-for-study'||general){
+        requestAnimationFrame(()=>{(general?generalPanel:studyPanel).scrollIntoView({block:'start',behavior:'smooth'})});
+      }
+    };
+    toggle();
+    window.addEventListener('hashchange',toggle);
+    const sent=query.get('sent');
+    if(sent==='study'||sent==='general'){
+      const msgs={
+        en:{general:'Thank you. Your message has been received.',study:'Thank you. Your study application has been received. We will contact you to arrange a short conversation.'},
+        es:{general:'Gracias. Hemos recibido tu mensaje.',study:'Gracias. Hemos recibido tu solicitud de estudio. Contactaremos contigo para acordar una breve conversación.'},
+        ca:{general:'Gràcies. Hem rebut el teu missatge.',study:'Gràcies. Hem rebut la teva sol·licitud d’estudi. Et contactarem per acordar una conversa breu.'},
+        hy:{general:'Շնորհակալություն։ Ձեր հաղորդագրությունը ստացվել է։',study:'Շնորհակալություն։ Ձեր ուսումնասիրության հայտը ստացվել է։ Մենք կկապվենք ձեզ հետ։'}
+      };
+      confirmation.hidden=false;
+      document.getElementById('confirmation-text').textContent=msgs[lang]?.[sent] || msgs.en[sent];
+      generalPanel.hidden=sent!=='general';studyPanel.hidden=sent==='general';
+    }
+    const values={address:CONTACT_DATA.address,email:CONTACT_DATA.email,phone:CONTACT_DATA.phone};
+    Object.entries(values).forEach(([name,value])=>{
+      const node=document.querySelector(`[data-contact="${name}"]`);
+      if(!node||!value)return;
+      const a=document.createElement('a');
+      a.textContent=value;
+      a.href=name==='email'?`mailto:${value}`:name==='phone'?`tel:${value.replace(/[^+\d]/g,'')}`:`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(value)}`;
+      node.replaceWith(a);
+    });
+    function activateSocial(key,url){
+      const el=document.querySelector(`[data-social="${key}"]`);
+      if(!el||!url)return;
+      const a=document.createElement('a');
+      a.href=url;a.target='_blank';a.rel='noopener noreferrer';
+      a.innerHTML=el.innerHTML;a.setAttribute('aria-label',key);
+      el.replaceWith(a);
+    }
+    if(CONTACT_DATA.whatsappNumber)activateSocial('whatsapp','https://wa.me/'+CONTACT_DATA.whatsappNumber.replace(/\D/g,''));
+    if(/^https:\/\/(www\.)?instagram\.com\//.test(CONTACT_DATA.instagramUrl))activateSocial('instagram',CONTACT_DATA.instagramUrl);
+    if(!FORMS_ENABLED){
+      document.querySelectorAll('.netlify-form').forEach(form=>form.addEventListener('submit',event=>event.preventDefault()));
+    }
+    if(FORMS_ENABLED){
+      document.querySelectorAll('.netlify-form .form-submit').forEach(b=>{b.disabled=false;b.removeAttribute('aria-disabled')});
+    }
+  }
+})();
