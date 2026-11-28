@@ -64,3 +64,14 @@ No public pricing, no robot mascot imagery, no claims of guaranteed business out
 
 See `docs/RELEASE_CORRECTIONS_V2.md` and `docs/RELEASE_V2_QA.txt`.
 The full approved original TIAP logo is retained, and header uses a crop without its lower descriptor. Home and What Is TIAP begin with `TIAP — Trabajador IA Personalizado`. Contact/Study copy, legal language routing and confirmation-flow issues corrected. Forms and indexing stay disabled before approved legal/contact setup. Catalogue localized descriptions still need a full non-condensed translation review.
+
+
+## V5 - Navigation / Homepage Update (28 Nov 2026)
+
+- Catalogue: 5 groups -> 24 business areas -> 237 application titles; selecting an application opens its own full text. Mouse hover on desktop and tap on mobile. Right-side keyword search preserved.
+- Homepage: only one Apply for a Study action (in hero). Other homepage calls to action link to How It Works, What TIAP Can Do, or Benefits for Business.
+- On mobile only, four navigation buttons appear immediately below the header on the homepage: What Is TIAP?, How It Works, What TIAP Can Do, Benefits for Business.
+- Other pages, contact forms, legal placeholders, approved photos, and branding remain unchanged.
+- Staging safeguard: forms disabled; search engines blocked until business/legal details completed.
+
+Upload the V5 update ZIP preserving paths and overwrite existing files; no need to reupload photos or documents.
